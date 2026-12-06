@@ -1,0 +1,488 @@
+Simulation {
+  DefaultAVI              0x4000
+  SaveOnExit              on
+  InputFile               ""
+  OutputFile              ""
+  #Comment1               "AVI: 0x1000=bool, 0x2000=byte, 0x3000=short, 0x4000=long, 0x5000=word, 0x6000=dword, 0x7000=float, 0x8000=double, 0x9000=time, 0xA000=large, 0xB000=error, 0xC000=string, 0xD000=intptr"
+  #Comment2               "ItemType: 0=null/store, 1=noise, 2=rectangle, 3=sawtooth, 4=sine"
+  Item {
+    Name                    Debug255_2i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    Debug255_3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    Debug255_4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    MasterDiag11
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    MasterDiag14
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    MASTER_Status
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    S1_Status
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O11u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O12u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O14i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O18i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O22u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O23u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O25i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O29i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O33u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O34u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O36i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O40i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O44u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O45u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O47i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O51i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O55u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O56u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O58i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO1O62i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O10u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O12i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O8u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O16u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O18u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O20i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O24u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O26u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O28i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O32u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O34u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O36i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O40u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O42u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O44i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI2O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI2O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI2O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI3O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI3O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI3O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO3O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO3O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO3O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO3O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI4O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI4O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI4O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO4O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO4O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO4O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO4O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI5O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI5O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI5O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO5O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO5O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO5O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO5O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI6O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI6O2u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI6O4i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO6O0u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO6O1u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO6O3i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO6O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O0u16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O2u16
+    Type                    0x004000
+    Value                   1
+  }
+  Item {
+    Name                    PO2O4u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O5u8
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O7i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O18i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O29i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O40i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O51i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PI1O62i32
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    PO2O6i16
+    Type                    0x004000
+    Value                   0
+  }
+  Item {
+    Name                    S2_Status
+    Type                    0x004000
+    Value                   0
+  }
+}

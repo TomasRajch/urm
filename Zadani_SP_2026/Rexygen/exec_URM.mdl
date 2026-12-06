@@ -1,0 +1,279 @@
+Model {
+  Name                    "exec_URM"
+  Version                 3.00
+  #RexVersion             "3.00.5 rev. 17331, Date 2025-07-04"
+  #RexVersion             "2.52.0 rev. 14374 - REXCONV, Date 2022-8-18"
+  ShowPortLabels          on
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  ShowPortLabels          on
+  SavedCharacterEncoding  "UTF-8"
+  MaskType                "REX sequence"
+  MaskIconFrame           on
+  MaskIconOpaque          on
+  MaskIconRotate          "none"
+  MaskIconUnits           "autoscale"
+  BlockDefaults {
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    NamePlacement           "normal"
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+    ShowName                on
+    Orientation             "right"
+  }
+  AnnotationDefaults {
+    HorizontalAlignment     "center"
+    VerticalAlignment       "middle"
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  LineDefaults {
+    FontName                "Helvetica"
+    FontSize                9
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  System {
+    Name                    "exec_URM"
+    Location                [10, 35, 385, 415]
+    __ProjectState          "{\"runtime_mode\":0,\"simstepsinput_ticks\":1000,\"simstepsinput_time\":\"00:00:00.000\",\"simstepsinput_unit\":0,\"tabs\":{\"windows\":[{\"id\":\"tabs11\",\"tabs\":[{\"class\":\"mdl\",\"current\":true,\"id\":\"exec_URM.mdl\"},{\"class\":\"mdl\",\"current\":false,\"id\":\"main.mdl\"},{\"class\":\"submdl\",\"current\":false,\"id\":\"main.mdl:main.ETC_interface\"},{\"class\":\"mdl\",\"current\":false,\"id\":\"task_MCcompTASK.mdl\"},{\"class\":\"submdl\",\"current\":false,\"id\":\"task_MCcompTASK.mdl:task_MCcompTASK.LaserTouchProbe_TCP\"},{\"class\":\"mdl\",\"current\":false,\"id\":\"task_record.mdl\"},{\"class\":\"mdl\",\"current\":false,\"id\":\"saveLoadData.mdl\"},{\"class\":\"mdl\",\"current\":false,\"id\":\"robotFake.mdl\"}]}]},\"watch_panel\":{\"signals\":[]}}"
+    #GUID                   "ff836496-6218-4733-b526-a8a9dceeb548"
+    Block {
+      BlockType               Reference
+      Name                    "DATA"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [95, 353, 140, 372]
+      SourceBlock             "execlib/DATA"
+      Source                  "StaubliTX40_DHpar.txt"
+      Target                  ""
+      Compression             on
+      IncludeData             on
+      FontSize                10
+      #GUID                   "80f40f58-cbcb-4a7f-bc22-0cc59ab41358"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "DATA_user"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 353, 215, 372]
+      SourceBlock             "execlib/DATA"
+      Source                  "data\\"
+      Target                  ""
+      Compression             on
+      IncludeData             on
+      FontSize                10
+      #GUID                   "e4276284-bb3c-492a-b5ae-2c4e77aaee11"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "ETC"
+      Ports                   [1, 2, 0, 0, 0]
+      Position                [100, 45, 150, 80]
+      SourceBlock             "execlib/TIODRV"
+      ShowName                on
+      NamePlacement           ""
+      module                  "SimDrv"
+      classname               "SimDrv"
+      cfgname                 "sim-staubli.rio"
+      factor                  1
+      stack                   128000
+      pri                     1
+      timer                   off
+      FontSize                10
+      cpu                     -1
+      #GUID                   "462a677b-204c-4868-93c6-33bab514e300"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EXEC"
+      Ports                   [0, 8, 0, 0, 0]
+      Position                [10, 8, 55, 297]
+      SourceBlock             "execlib/EXEC"
+      ShowName                on
+      NamePlacement           ""
+      target                  "Generic target device"
+      tick                    "0.02"
+      ntick0                  2
+      ntick1                  5
+      ntick2                  10
+      ntick3                  120
+      pri0                    14
+      pri1                    15
+      pri2                    16
+      pri3                    18
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      cpu0                    -1
+      cpu1                    -1
+      cpu2                    -1
+      cpu3                    -1
+      #GUID                   "f13da495-ae94-48ab-b9dc-58a43214ec06"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "HMI"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [95, 323, 145, 337]
+      SourceBlock             "execlib/HMI"
+      IncludeHMI              on
+      HmiDir                  "hmi"
+      SourceDir               "hmisrc"
+      GenerateWebWatch        off
+      GenerateRexHMI          on
+      RedirectToHMI           on
+      Compression             on
+      FontSize                10
+      #GUID                   "aea36b44-18f8-4bf4-80be-f674bc2d095a"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "INFO"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [10, 353, 55, 372]
+      SourceBlock             "execlib/INFO"
+      Title                   "Staubli TX 40 URM"
+      Author                  "Švejda, Jáger"
+      Description             "Konfigurace robotu pro výuku URM na localHost"
+      Customer                ""
+      FontSize                10
+      #GUID                   "98f55417-552b-4226-ac99-1420972fe958"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "PROJECT"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [10, 318, 55, 337]
+      SourceBlock             "execlib/PROJECT"
+      CompileParams           ""
+      SourcesOnTarget         off
+      TargetURL               "localhost"
+      LibraryPath             ""
+      FontSize                10
+      PreBuild                ""
+      PostBuild               ""
+      #GUID                   "a4b950f8-0ecf-40eb-b474-0cbd58df97dc"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "main"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [195, 63, 245, 77]
+      SourceBlock             "execlib/IOTASK"
+      factor                  1
+      stack                   10240
+      filename                "main"
+      MDLOPEN                 on
+      FontSize                10
+      #GUID                   "39b10421-c4a5-429c-9e68-8be35d47f733"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "robotFake"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [285, 63, 335, 77]
+      SourceBlock             "execlib/IOTASK"
+      factor                  1
+      stack                   10240
+      filename                ""
+      MDLOPEN                 on
+      FontSize                10
+      #GUID                   "effb5f2b-a8e8-43f1-9f96-83f44526b5cf"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "saveLoadData"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [95, 198, 145, 212]
+      SourceBlock             "execlib/TASK"
+      factor                  1
+      start                   0
+      stop                    3
+      stack                   10240
+      filename                ""
+      MDLOPEN                 on
+      FontSize                10
+      #GUID                   "111ded41-083a-441c-86b7-d53a6814aacd"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "task_MCcompTASK"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [95, 163, 145, 177]
+      SourceBlock             "execlib/TASK"
+      factor                  1
+      start                   -1
+      stop                    -1
+      stack                   10240
+      filename                ""
+      MDLOPEN                 on
+      FontSize                10
+      #GUID                   "3ff303a8-da69-48ef-9300-3499de0c26d0"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "task_record"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [185, 163, 235, 177]
+      SourceBlock             "execlib/TASK"
+      factor                  1
+      start                   -1
+      stop                    -1
+      stack                   10240
+      filename                ""
+      MDLOPEN                 on
+      FontSize                10
+      #GUID                   "c1f68e84-614a-4b74-b9c4-d436bf1516e5"
+    }
+    Line {
+      SrcBlock                "ETC"
+      SrcPort                 2
+      DstBlock                "main"
+      DstPort                 1
+      #GUID                   "0525d81a-1fad-46f6-bdcb-9bb48ad02c15"
+    }
+    Line {
+      SrcBlock                "EXEC"
+      SrcPort                 2
+      DstBlock                "ETC"
+      DstPort                 1
+      #GUID                   "5742ac17-d0ce-4adf-a334-7347eb83712a"
+    }
+    Line {
+      SrcBlock                "EXEC"
+      SrcPort                 5
+      DstBlock                "task_MCcompTASK"
+      DstPort                 1
+      #GUID                   "c500235e-022a-46aa-9da4-4cc49ffea56f"
+    }
+    Line {
+      SrcBlock                "EXEC"
+      SrcPort                 6
+      DstBlock                "saveLoadData"
+      DstPort                 1
+      #GUID                   "27ea2d38-d40f-4a4d-b34c-3260d593c655"
+    }
+    Line {
+      SrcBlock                "main"
+      SrcPort                 1
+      DstBlock                "robotFake"
+      DstPort                 1
+      #GUID                   "0e271a27-4a0d-4c10-8158-dc3f5c13ec6f"
+    }
+    Line {
+      SrcBlock                "task_MCcompTASK"
+      SrcPort                 1
+      DstBlock                "task_record"
+      DstPort                 1
+      #GUID                   "9c1ca826-11a5-4eab-a65b-6522b4b688a4"
+    }
+  }
+}

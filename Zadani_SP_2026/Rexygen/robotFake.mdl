@@ -1,0 +1,3908 @@
+Model {
+  Name                    "robotFake"
+  Version                 3.00
+  #RexVersion             "3.00.5 rev. 17373, Date 2025-07-28"
+  ShowPortLabels          on
+  SavedCharacterEncoding  "UTF-8"
+  MaskType                "REX sequence"
+  MaskIconFrame           on
+  MaskIconOpaque          on
+  MaskIconRotate          "none"
+  MaskIconUnits           "autoscale"
+  BlockDefaults {
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    NamePlacement           "normal"
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+    ShowName                on
+    Orientation             "right"
+  }
+  AnnotationDefaults {
+    HorizontalAlignment     "left"
+    VerticalAlignment       "middle"
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  LineDefaults {
+    FontName                "Arial"
+    FontSize                9
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  System {
+    Name                    "robotFake"
+    #GUID                   "920eabff-f01f-4f7e-a8c8-543f6f9592ea"
+    Block {
+      BlockType               Reference
+      Name                    "CNI"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [135, 43, 155, 57]
+      SourceBlock             "mathlib/CNI"
+      icn                     8
+      vtype                   "4: Long (I32)"
+      FontSize                10
+      #GUID                   "f28118d5-708b-4c03-a016-5e2a1987ca69"
+    }
+    Block {
+      BlockType               Goto
+      Name                    "Goto"
+      Position                [195, 92, 455, 108]
+      ShowName                off
+      GotoTag                 "ETC__S1_Status"
+      TagVisibility           "local"
+      BackgroundColor         [1, 1, 0.34902]
+      ForegroundColor         "black"
+      #GUID                   "bb7b9bdf-2b99-4e0a-83c5-4247d98b32c6"
+    }
+    Block {
+      BlockType               Goto
+      Name                    "Goto1"
+      Position                [195, 42, 455, 58]
+      ShowName                off
+      GotoTag                 "ETC__MASTER_Status"
+      TagVisibility           "local"
+      BackgroundColor         [1, 1, 0.34902]
+      ForegroundColor         "black"
+      #GUID                   "89eb5a3c-c7b2-46a3-a531-b7a03a0a7a7c"
+    }
+    Block {
+      BlockType               Goto
+      Name                    "Goto2"
+      Position                [195, 122, 455, 138]
+      ShowName                off
+      GotoTag                 "ETC__S2_Status"
+      TagVisibility           "local"
+      BackgroundColor         [1, 1, 0.34902]
+      FontSize                10
+      #GUID                   "21b3cc14-c9d6-4489-a264-c7a2bcf84339"
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J1"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 210, 230, 240]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "98c62624-4c16-428d-89a0-ac233452f774"
+      System {
+        Name                    "SR1_model_J1"
+        __CopyByReference       off
+        #GUID                   "98c62624-4c16-428d-89a0-ac233452f774"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "89f05860-734a-468b-b663-47f869fed22b"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "89f05860-734a-468b-b663-47f869fed22b"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "30122452-e232-4f88-a80a-4924fa7bda45"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "d5295f2b-82e1-41ea-a0ca-5ea501fa5e92"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "e8a4bd44-7430-4e3d-81fa-64cd2fcc817b"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "be97b544-94b7-412d-839e-3933866d6385"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "c3024cdc-af24-4961-8dca-d685310d8e26"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "1ecd8933-3103-4c84-a3bd-c128a40242e1"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "1b87a9df-3276-4e4f-acc2-965cf82ad8a3"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "1c222012-3e07-471d-b84b-c76a4f1173cf"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "8b076c88-ac61-4738-9f12-5c1f3898b23f"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "47c73dac-1dcc-450c-9a75-47bdf107d170"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "454e28e0-597a-4c9c-a7d8-87b7a804e15e"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "1f9234bd-2c3c-40b8-b5a4-bee615ab0612"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "61483034-2cc2-4b22-89ff-68bc8cfa5a9c"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "e6d9e8bf-e15b-4252-8463-66dedc41bb3e"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "2417774c-ceed-4f7e-aee8-38c9c0d5dd82"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "f17a1678-3869-45ae-a0f7-c0d03ca0e45f"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "cc03fa9a-43a1-4079-bc56-537ed20f79ea"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "bc2d6714-98ab-4e12-8656-71ef7fc558aa"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2648f6ba-203d-4a83-afbf-e49c87aa387f"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ba572e7c-fafa-4b76-8df2-4fdc3a8122de"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "f0298317-862b-4b4c-8284-24c1097ced46"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "c1fbd21e-56be-4f0f-97a1-9f2744db8944"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "49bad86e-9768-432b-a961-ee5be63ed089"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "9762b16d-6fe8-4eb7-a0a0-37d7773be3f6"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "537d3176-4608-4e4a-9b3a-0c7d931ab88e"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "a7263378-94a4-40e0-b81f-1164c76b867c"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "b6153474-f2ad-4cb4-a479-2576a1d24fde"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "02aa9043-cef5-4570-a372-b25b4fed2fde"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "ca87a6a3-1dcf-4130-9a12-586dab2cd85f"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "37c850ac-1c04-4bbd-942e-e50641643a46"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c2c80a4f-4f47-4169-9866-be1eb1f5de16"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0be2e455-f757-47f8-b79d-94602b269b6d"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "57223cf2-f945-4845-ba9e-a8776c2e2e73"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "bc4a7a03-debf-41f8-b084-8720a49d95ad"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "694e2bb5-d8ec-4ff8-9bf9-ed40cb5ba5fb"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "55deca65-d027-428c-aee5-6925aca4a430"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8ce05b9f-9c7b-4cab-81ea-76bc9ab52049"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "85ba52e4-9524-4e23-98e8-b037b32f5a50"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0835fafd-a05c-4410-8a96-61cce6b56cd3"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "18b62de1-5c96-4762-b903-0ece10ee2e9c"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "4f212ff3-577d-469c-b150-a75fd9c69488"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "28fb8b2b-c276-41ad-9ac3-b63cc8a3d98d"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "5c3d3e39-0918-47e9-8cae-7ebe962ee943"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d6ac1f1b-0c5f-48f0-a70e-c47ed8037c46"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b6053337-4ee3-4299-8794-217db8d4f7c3"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b289ccd0-0815-4c1f-93d7-23d0408d0586"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "da374b48-858f-4954-85da-30480ea30418"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "146ac03c-98f2-4645-9ea8-4dbe465eff53"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ff6eeaee-2b04-4b8f-af6a-84a5a31be6a3"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O4i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "2db669fd-bc8f-4551-995e-d5174982e4b6"
+        }
+        Block {
+          BlockType               From
+          Name                    "From1"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O2u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "0871bf07-15d9-4f5f-a531-75dd20ec5349"
+        }
+        Block {
+          BlockType               From
+          Name                    "From2"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O0u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "7ce9afe8-0065-4374-b418-207776473716"
+        }
+        Block {
+          BlockType               From
+          Name                    "From_5"
+          Position                [135, 130, 335, 150]
+          ShowName                off
+          NamePlacement           ""
+          GotoTag                 "ETC__PI<id>O7i32"
+          BackgroundColor         "yellow"
+          FontSize                10
+          #GUID                   "edf93973-8255-4b9f-80b8-12bf96a6532b"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto2"
+          Position                [830, 20, 1030, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O0u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "fd8f7d75-d12b-4574-9b80-d6c572896a85"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto3"
+          Position                [830, 90, 1030, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O3i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "c4275328-5eca-4a13-858d-5aa07c7105d0"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto4"
+          Position                [830, 130, 1030, 150]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O7i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "b2064f9f-88ed-4a17-bd39-22646a11a131"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto5"
+          Position                [830, 55, 1030, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O1u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "0096e172-d98c-4108-a4b3-d8d8b7e91e3b"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto5"
+          DstPort                 1
+          #GUID                   "9056c3e3-81a0-4cf5-875e-57a5cb99fced"
+        }
+        Line {
+          SrcBlock                "From"
+          SrcPort                 1
+          DstBlock                "Goto3"
+          DstPort                 1
+          #GUID                   "79413df0-5af7-49bb-96de-8846291ded7d"
+        }
+        Line {
+          SrcBlock                "From1"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "9d978ebe-ea53-4330-bdc3-d2ab77dd7aec"
+        }
+        Line {
+          SrcBlock                "From2"
+          SrcPort                 1
+          DstBlock                "Goto2"
+          DstPort                 1
+          #GUID                   "ab1f2133-9419-4c3b-8d8c-0a62e64a1312"
+        }
+        Line {
+          SrcBlock                "From_5"
+          SrcPort                 1
+          DstBlock                "Goto4"
+          DstPort                 1
+          #GUID                   "aa9476fb-a482-4c1f-ab29-42fd09e8cc36"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "b09a22b6-409b-4dfb-9e10-a1800ca6116a"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "e5a93dd8-2968-4500-8884-2ccdb5d7f490"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "673286bb-128f-4a7a-aa89-20d3974c0b41"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "53e04ed2-05a4-4683-9a61-a02340f54c0c"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "81b2f353-8c7b-496b-bed1-876c847752c2"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "d457be1f-6c7b-4562-9b5f-9abdbf2bfbbe"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "a45128f8-2783-4fc2-8d74-7bba0c862233"
+        }
+        Annotation {
+          Position                [80, 135]
+          Text                    "TargetVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          BackgroundColor         [1, 1, 1]
+          BgOpacity               100
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "538a01d9-96f5-4c37-9161-eab5c41ec5e2"
+        }
+      }
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J2"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 260, 230, 290]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "cfb76f52-eecf-4175-b935-91102140d779"
+      System {
+        Name                    "SR1_model_J2"
+        __CopyByReference       off
+        #GUID                   "cfb76f52-eecf-4175-b935-91102140d779"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "260b7aac-8fb5-4ead-b670-1ad503de559c"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "260b7aac-8fb5-4ead-b670-1ad503de559c"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "46be0c59-ad6e-41e7-bf4e-f84cd7c2be74"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "67e12089-cdd3-416f-8018-b26d3667a7dc"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "792ff85f-a30d-4d6e-9684-4142af63242c"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "730927ed-82b9-4644-b4b5-3d6f1ec6a154"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "72287389-49ac-4ae8-8ae9-f5d26f72c065"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "aebbfb6f-bbf0-414f-92d1-4cb5ec4497d2"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "4812a300-2283-4e79-81e1-9fc10b9af247"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "97493a12-a454-4839-8dad-8aae0035377d"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "6421080b-2cec-4431-aa2c-df57d611ebfd"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "3387cc06-6d18-4d1b-88cb-ba069c4ae515"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "40a8ceb5-7ce8-4573-b9d0-02e041bf7019"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "a564e287-0c08-40d3-8cef-9146f268c3bd"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "b3c83656-0bb5-45cf-967f-81e572b5fd9e"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "6bb1eb87-143d-4c69-928f-e364bd4a39c6"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "cd91980b-49d7-4299-9ae4-bad6d2d5d141"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "854e69e5-8b87-46f6-a9ce-1308dc708481"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "6f1a25f7-8005-438f-8093-7a77b7ca22d6"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b1bd7b16-1494-406b-9f97-9c1ced392735"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "21c5da35-226e-41f4-a19e-d1f31343a6e4"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "eac1ebc6-58fa-47b8-9099-52d4aa898bcb"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "3dc2cad5-f6ee-4ec5-a504-4a969336895f"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "38f4881d-3eec-4c55-8994-99a02fc4a33e"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "0bc35106-a945-4bfb-aa2f-a2ee17c35f53"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "7be44a1f-0da8-432e-8483-b5bd82ccac5e"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "a1180773-0a87-4f88-afcd-5cb976861856"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "3d57437b-782b-4da3-b151-1e7cc44d3d2a"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "588e4b0b-7463-4275-9963-2766c342d405"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "292694f3-5717-4983-928f-02a2970f15fa"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "49a67b31-4866-4112-b550-0d049fbe8066"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "0378a260-da28-41ab-bcf2-2e24ce23f24c"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2fce142e-580d-487a-af06-8e07df96a927"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "abd0aeb5-3f13-4b07-a246-5e2d5a7ca921"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "9094cd9e-fdcf-413a-8cbe-153affffc97b"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8c754a23-c349-4138-b3d1-5f88c0729c6e"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "5ff9a9a2-a9b6-4181-8cff-c2ea1a8021c8"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "4bdee097-3648-4de7-8000-711671cc4c19"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c6ea660b-34dd-4253-a42b-a3966227301d"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "91e46ad5-c938-43ef-8829-833d7011ea9b"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "e72072a9-e117-4d23-b5bc-02cc2cc2f68d"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "63ec2e2f-27bb-4245-a606-77db3bf4d31e"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c0ed2963-2861-4c13-baf2-5453156b4ca1"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "48d8a10d-16df-4cb1-aeef-ac985d253d29"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ccce41c0-b3b6-4804-9ea7-be1d798cf0ce"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "a3ee5d72-3d78-4dcd-8d6a-312d6dae9c89"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "6b07239e-31ec-45e2-aab7-49b5a044d19f"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "69d3db09-cd92-48f8-845c-9008e1c6972f"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c4bce1a3-a79a-499c-9ab2-475ce2b02172"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "16ed6a0c-abe5-4e29-8ddd-1abc1dc29280"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2f66244d-ee65-4268-b3c7-7cbbe02df9a8"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From3"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O12i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "82dbed8c-f127-4728-9cdf-0061d98bd7da"
+        }
+        Block {
+          BlockType               From
+          Name                    "From4"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O10u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "8a968bb5-1576-49e9-a6c3-257369615425"
+        }
+        Block {
+          BlockType               From
+          Name                    "From5"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O8u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "1c2a0354-2445-44c1-9a2d-239cc89b7958"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto"
+          Position                [825, 20, 1025, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O11u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "c44f6e01-3304-4ea7-9520-502459c5a18a"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto1"
+          Position                [825, 90, 1025, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O14i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "ce4d0956-e0a4-4f6d-96f7-96007074aac6"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto6"
+          Position                [825, 125, 1025, 145]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O18i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "eb98334c-add4-4859-bd28-fcfe8c2db2f3"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto7"
+          Position                [825, 55, 1025, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O12u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "cbb25b5a-114a-4ac8-8a02-87aa73b6d406"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto7"
+          DstPort                 1
+          #GUID                   "d2e4be65-023b-406d-ab5d-20bf06f6386a"
+        }
+        Line {
+          SrcBlock                "From3"
+          SrcPort                 1
+          DstBlock                "Goto1"
+          DstPort                 1
+          #GUID                   "e7216ec7-d62e-40bf-815f-d5b84e917cd0"
+        }
+        Line {
+          SrcBlock                "From4"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "b1cd9cdc-5f73-4163-9d26-344b10049ad1"
+        }
+        Line {
+          SrcBlock                "From5"
+          SrcPort                 1
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "6dfb27e5-f611-4b84-aafd-185bcc12d0c0"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "937477e7-c06b-48d9-b667-2edd96a92e25"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "31108330-ed50-4f0a-af2e-42639aa10ff9"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "dd93c7b5-bb23-406a-b7e8-1876d56b1be9"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "191ce351-c240-4f0e-9c59-fd32cff867ac"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "9ba64be2-4c70-4ea2-9d0d-2f8f8bb541e2"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "f3faf340-ddfd-4ecb-9db0-7461469645da"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "60d8c17a-a676-49cb-b997-e237f09a6eb9"
+        }
+      }
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J3"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 310, 230, 340]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "6695acfb-442a-4bc3-8539-150270fe5a68"
+      System {
+        Name                    "SR1_model_J3"
+        __CopyByReference       off
+        #GUID                   "6695acfb-442a-4bc3-8539-150270fe5a68"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "8c27cd44-3921-4861-aa9b-1c46eb724aff"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "8c27cd44-3921-4861-aa9b-1c46eb724aff"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "05f8eaf3-d8c2-4191-af49-098043349f8e"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "4bbfc6ff-fcaa-4a57-84b9-a9deea2884c5"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "80c68edd-bdf1-4868-b25a-ddb90e8de22f"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "8aa0967b-58c3-462a-95aa-4456512e0367"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "aa864080-e75a-460a-940c-df8cde3a4d6e"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "cc746f7c-ffd6-42ad-a46d-7c2a5f46a784"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "76b36f6d-521f-410e-baff-2cd243c3fb90"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "f9e25650-7571-4a1a-ad06-93572d42437d"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "d4e81062-a54f-4e77-b348-6ddcf8b0ed5e"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "1fb0db8d-06bb-4837-bc3a-744d56a29c51"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "3b3646aa-c037-4c37-82d5-0e13d7dbda84"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "7ad4478f-f618-4f57-bd08-6c323c641473"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "3e6a998f-2ae8-4bf4-9a5c-25f16f4a0304"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "f4c22cdc-24bb-401e-ba9c-d87322c0d55a"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "22723953-fd52-4d05-b921-63757725ace7"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "28322cab-e739-42b5-9e03-481cb43c3290"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "64f51abc-f8d4-4291-9d7c-e21874e8149c"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "e2abaeae-c669-4554-b4f4-211eeb1c1fef"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "e66a30d9-28f5-4a4a-a40b-7ff3f523050a"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "781f9bff-a2e4-47d1-85fa-5d30c27ff704"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "9ac7c117-0012-4789-b088-15b1d10a6aad"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "ba1acf67-fdf0-45e2-9df5-f50e2785f86f"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "52494bfd-bfce-4003-8ddc-4ff589ed5817"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "f3224d75-dd48-4c57-891b-e0c7818b144e"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "16be93bd-3efc-4323-8b26-21e7fcc438ae"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "330281c5-76d7-4a38-a279-6b2eea8b5132"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "4ee7729f-72d2-4815-a2cc-e1e8e3cfff89"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "db30eaa2-98d6-4605-bc98-d44b161be776"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "73b0b156-1317-41be-994c-7f08c5a60597"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "ad226027-8616-4ffd-a260-2a4e8eaa1d83"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "52567086-a950-4597-856b-db81f9b19377"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "273ee9e8-5cb0-4f6d-aedd-21f0295bb2b9"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8dd88b7a-e041-46cd-9252-29580d66b8ef"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "a2df04d4-820f-49d9-84b1-3c5cf445f00a"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "9d338234-f0c2-45c9-b890-ecdbeb527a26"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b176d4c9-4662-4b91-94b4-6021bc98ca98"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "4a43c274-8bc4-4ae5-8a72-4602bdb0a961"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ec5eddde-ca2e-446b-9389-d800b2b471ff"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8915f1b0-ad65-4eca-a6e7-44612f640f9c"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c4ec66df-67c6-45e8-9238-373b5e21e844"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "7e29dc09-8b8d-44fa-a729-f0472f1a6c6c"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b2406487-22ff-48b0-9ed1-7b0dc1f1dd73"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "6a26ffe4-a67b-4c79-bd96-9be5c33fdbcd"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "143ce095-8b7f-4596-8158-9eb4e3c79b5d"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b6af7655-1a0c-462f-b7fb-d95e89e49c5a"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "62696905-ca46-457d-8c1d-4e3bb97bdec0"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "be173141-f8a2-4bb4-915c-de7e5757a4f7"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "edd21cc0-fd96-4197-a4cc-da9734899763"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d93e4bb4-2cb0-4eeb-8045-ad162a4c2134"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O20i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "5e21494d-63f7-49d8-8638-e59ee24566c8"
+        }
+        Block {
+          BlockType               From
+          Name                    "From1"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O18u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "f34418bf-6f92-435c-926c-0f4b24c01af6"
+        }
+        Block {
+          BlockType               From
+          Name                    "From2"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O16u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "18337803-0cc7-4837-b2ed-506a90fcbf97"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto"
+          Position                [830, 20, 1030, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O22u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "87f39460-c9d7-4ce7-b572-73cafc7c5893"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto1"
+          Position                [830, 90, 1030, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O25i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "4d827351-8b98-4831-8c95-8f0695ff09f5"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto2"
+          Position                [830, 125, 1030, 145]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O29i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "f50c4f8b-38a9-4d36-a941-711c2410485b"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto3"
+          Position                [830, 55, 1030, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O23u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "4a89ce4e-b81f-4216-8bcf-5f9436e5ce1d"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto3"
+          DstPort                 1
+          #GUID                   "3ff44bfe-5425-4997-ac19-db46a9a2ef29"
+        }
+        Line {
+          SrcBlock                "From"
+          SrcPort                 1
+          DstBlock                "Goto1"
+          DstPort                 1
+          #GUID                   "9ccb82c8-6f1a-43fc-a268-c3d6cf7e40c1"
+        }
+        Line {
+          SrcBlock                "From1"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "091cd990-52a7-4e71-b108-78464ac13fc2"
+        }
+        Line {
+          SrcBlock                "From2"
+          SrcPort                 1
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "c1ba284a-2b88-4da2-b5fe-e8e243323395"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "e61934e2-925c-4bd0-bc61-f9dd0823a7bc"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "6d3cefa2-6495-44bc-a1d2-05dcab21bfb7"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "8f1c7b13-3ddd-4afd-9477-1f378fa96dbd"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "8cc107f8-448f-4109-9354-703d24df35f2"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "43f99dc4-97d4-436c-b775-365862c2bb78"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "8da5af2f-b8d5-4396-9b78-7b13416621cf"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "737ed31f-100a-4f6a-aced-c0cc2c6c2965"
+        }
+      }
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J4"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 360, 230, 390]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "986afd65-e6f2-428f-baca-d927355a0ddd"
+      System {
+        Name                    "SR1_model_J4"
+        __CopyByReference       off
+        #GUID                   "986afd65-e6f2-428f-baca-d927355a0ddd"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "1044d1a2-ac7c-440d-8544-f044166f5c00"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "1044d1a2-ac7c-440d-8544-f044166f5c00"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "7d28d129-3fb8-4b96-a409-cd09afc3bff1"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "9aa9985f-bf69-481f-b37b-d4ec0d8fae32"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "903add92-ecea-4cc6-8412-8716e938aa15"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "835062bf-6eb0-4089-a1cd-5b8ee4ac1faa"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "3db3076d-8400-4ea4-8d8e-877e837e8bf0"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "45a719aa-e4ea-4306-9bfd-fcaf14007870"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "4ce5ccbb-aed2-450e-9453-9e982668e0b5"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "c9b4d7bf-94ac-4bb3-9462-3bf091ab276b"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "85d3be3f-23ff-4e83-992a-b30fc46f2bf5"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "e63826c6-3863-4156-b7fc-c24e9582cfe3"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "835fcdaa-d213-4036-94a4-9fa4fcd0edf1"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "7a56d4e0-7ad3-442d-88a0-7022a81b9618"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "7b12b093-e040-49f5-a775-db71d6188736"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "2deb8028-5ba6-4221-8557-097061b638d3"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "743056a2-f0ac-4004-bfdc-fada9b3f7a6a"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "96ced5a0-eec1-4378-ad93-f6466bdb233e"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "e858df73-fdc2-47a2-b411-93109cf9fe99"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "7dd833d5-a8f2-476e-b81d-492d51eb7786"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "56ee9d4b-6748-4f87-8328-4dbbfbc127c6"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "7cb5e20b-639a-4f03-bb52-54ca00cbf390"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0ec8fe8c-0465-4273-b289-8a7776028d4e"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "d3e57ef8-cc79-4399-bca5-0df5c8a965b3"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "b21f18a0-8961-45cf-906d-2ae892a4062d"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "ebd3f41b-6044-49a1-9c1f-3237fd215992"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "2a414f02-4800-4cfd-9a88-a23c2f4dba03"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "015d5445-be9c-45fb-80a4-552888528937"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "d5cc3f00-d89d-4e41-aa3c-e6c0bff86ce5"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "dc63ed98-7129-484b-97a2-7d44d8e7bc81"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "c866da68-8fe5-4458-adcc-b750bc820984"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "b94b3a8c-a10f-4f9b-80b3-ae3f96abd958"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "e0fef90f-5379-422e-9127-7b8cb0aa11ce"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "55d549f0-7491-4562-9720-8c1a4fa3fbec"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "1b56ebf3-95a0-4656-91ae-77a3f569dbaf"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "3018e245-5351-4bc4-84d5-6ccbcd7e2d58"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2fe29d9a-ff26-4642-bfac-cc985748f487"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0ca4854a-da76-41e2-9bce-24b6d052d871"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "7aebb700-2a15-484d-9fc3-7eaf2976ad92"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c4a771d9-e6c0-4c5f-9dad-a4df670843b1"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ee573a2d-4b93-426a-99c8-b76509f07fb2"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ca0f34f8-edaf-4503-99ef-6d0f15d94f82"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0aa316f7-c8b1-4011-a81f-7d15ad8c0883"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "fdb27de9-493f-4fb6-992d-516f42a0780e"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b79d29ea-43f0-4904-ac4f-7633ce56c681"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "bd91e5dc-e470-4576-b079-ef30efaf4173"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2ef33c74-3002-46a6-a4e4-ae716f068e4b"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ab6513c4-2ffb-45db-98d9-10d4751e3b7c"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d12b6611-5e16-4bb1-b993-97f8b7ba6467"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "a548b377-0921-4db9-b379-beadde582bdb"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "eb374d95-d511-4f64-affd-641ce9aeea18"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O28i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "514c853e-959b-4d26-aa38-256c9f0debb1"
+        }
+        Block {
+          BlockType               From
+          Name                    "From1"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O26u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "b28759ad-5a19-49c7-bc13-01cb074c5280"
+        }
+        Block {
+          BlockType               From
+          Name                    "From2"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O24u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "f63ab461-8984-4706-ac72-6970d4356be0"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto"
+          Position                [830, 20, 1030, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O33u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "f6b6c5ac-e8ac-4972-823f-3a711ec4209e"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto1"
+          Position                [830, 90, 1030, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O36i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "dad0934e-8a59-4148-a30e-3aaf07490b87"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto2"
+          Position                [830, 125, 1030, 145]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O40i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "46c1b377-05de-4f36-89fe-1194b0ed91e0"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto3"
+          Position                [830, 55, 1030, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O34u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "88f0ce2e-b21e-4a01-95e5-ea6d12fc0f39"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto3"
+          DstPort                 1
+          #GUID                   "dee050fb-3ed6-42ee-a6df-450cb2011c15"
+        }
+        Line {
+          SrcBlock                "From"
+          SrcPort                 1
+          DstBlock                "Goto1"
+          DstPort                 1
+          #GUID                   "370e1c8e-9266-49fb-b334-57e4c3d13091"
+        }
+        Line {
+          SrcBlock                "From1"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "c29634cc-dfa4-4538-8eb6-605e5efffde9"
+        }
+        Line {
+          SrcBlock                "From2"
+          SrcPort                 1
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "446c640d-3882-42ca-8d84-4003515c40e0"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "e8ffcee0-c2bc-4c39-8b9e-85dc8df2baa2"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "b44221d5-4e97-4a94-a404-8e16d725884a"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "bb54a5ac-6404-4bce-8b70-6e6771175ab0"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "b8fc92fb-c5f4-4631-8c68-673972e00fbe"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "862fe66f-ff11-4116-89a8-4102ca1c9f7a"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "9c3ca928-0a39-41f8-94ea-fac88b74e00a"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "4f54bc34-5bf9-44aa-8267-f9ae6fea1c46"
+        }
+      }
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J5"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 410, 230, 440]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "724b111c-286e-4c48-b56b-12d9a0875428"
+      System {
+        Name                    "SR1_model_J5"
+        __CopyByReference       off
+        #GUID                   "724b111c-286e-4c48-b56b-12d9a0875428"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "18451097-c10d-481e-8bee-dd30c6814e53"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "18451097-c10d-481e-8bee-dd30c6814e53"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "24045bc3-bb1f-4b2c-ab4a-41dbf118f22b"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "b1fd9e05-368e-48c1-adac-214c15604e78"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "6dd5084c-4ebc-4559-b701-6fabdc4af803"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "f9bae2c3-b12b-44bc-ae58-9d83d551edef"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "4ab39943-7407-4c9d-b4bf-a51350160108"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "98e311e2-04c4-4f1a-a011-a1ca15b5ca41"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "7ec4f057-4ee2-4d86-b443-225fc7bda283"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "0fc95a06-c072-4f35-a997-3518ef598595"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "f2467a25-4473-441c-a3e6-1b3aa6458be0"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "485d778e-20d0-4f42-a2ee-ba90e6f4ac0d"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "23f90bde-47ac-473e-973a-627464e4468d"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "bf955899-ff47-4dbe-9637-ad130a0b4e83"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "c998ab11-2ca9-483b-9a15-29df1cbf9690"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "48d36d7b-bb4d-4303-9f7f-8676a039a41c"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "bec8703b-9fe5-424c-8f21-e594236558bc"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "d4c160af-c887-4223-8304-6c0c7c411801"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "ea6869a0-808b-4bfb-bcc3-7687e870f045"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "09b3c8ea-6b81-4e1c-a7af-5dbf1a3bb951"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0bf66678-2887-4c8f-8bea-d345ff646ccb"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "1838012d-749e-4b03-b562-35e14640f79c"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "5be53eeb-935e-4f0a-b4ef-35462f4a96f6"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "315f7baa-cefd-4468-aea8-2c208c3933bf"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "a5780c58-73e9-4b70-8366-3da3ed048dc8"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "20d5bfd2-0d5b-4534-9a76-a478f69f6ae6"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "a301ed7f-160f-4783-bc07-dc8499a98af3"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "c998840a-923c-4ae2-ae3d-2eca1cc62d78"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "8d78809a-0aa5-44f5-a169-cc103c8931b9"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "9066f733-c272-4287-843d-6ef63cd813ad"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "21162353-6a29-4185-a1ac-2d02e30d28be"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "046396e8-58d3-46df-b42d-afc3b738ebe6"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "3787f499-6b96-457b-8014-40eecc130608"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "9cc6fb6b-0f11-4b4a-8b95-5dcb57c9a232"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "3fd1faea-730e-48f9-8628-a6bd77393e31"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d2df5708-c718-4d6e-88bb-39daa1342a54"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "5c4f6a88-c4fd-441f-b374-4c92ed7415b4"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "cf85408d-8c53-4849-960b-09db3174c743"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "53b26c90-b43b-4af9-8c2d-a623cb0839cf"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c87f1275-e87d-491e-88b5-ead393dd0c88"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "43feb1aa-294e-4518-bec2-29f75999372d"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "94fa38e4-45f7-4f29-80c2-085936fcb9ca"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "cf62018a-9dae-4bdc-ad65-30d947420750"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "a3590c25-5cd9-451a-9670-32171f7699e5"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "07dfa707-5bc5-446a-87d6-d43533988ec3"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2151fe2f-85dc-4c37-a1aa-4a6e5489f921"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "288ff03e-534b-4568-bede-ee1b97f93a09"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "0b09b4d1-0669-495f-bdd7-4e81fdbcafff"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "3e67e003-b313-428e-8c16-9722bcfeebac"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c68f2243-d379-4c08-9fa6-ea2a125bc48e"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2099e67b-1df5-42ff-90c0-ab24cd5aa8bb"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O36i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "a9a591b2-4b19-44c6-b16e-f82e09387e34"
+        }
+        Block {
+          BlockType               From
+          Name                    "From1"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O34u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "fc27920f-670f-458a-afd4-eda48034d1a5"
+        }
+        Block {
+          BlockType               From
+          Name                    "From2"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O32u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "d92b1543-ba7e-4511-9b5b-731799b4ef61"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto"
+          Position                [830, 20, 1030, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O44u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "033673fa-2c82-417d-9a09-a5b2df52e057"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto1"
+          Position                [830, 90, 1030, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O47i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "544a5852-a223-4449-a77b-8f64d381882c"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto2"
+          Position                [830, 125, 1030, 145]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O51i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "9aeb1968-abfd-45a0-8bbc-e92af6ad3ba1"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto3"
+          Position                [830, 55, 1030, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O45u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "f3edc361-ab14-43ff-8504-1f58d8b5ce6e"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto3"
+          DstPort                 1
+          #GUID                   "12334304-80db-4288-8af3-ffbdc001e037"
+        }
+        Line {
+          SrcBlock                "From"
+          SrcPort                 1
+          DstBlock                "Goto1"
+          DstPort                 1
+          #GUID                   "4bf27597-38d7-45c4-a91f-ed6083de3a4d"
+        }
+        Line {
+          SrcBlock                "From1"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "b37decdb-d9bc-4415-a6e0-048b49c2bb3d"
+        }
+        Line {
+          SrcBlock                "From2"
+          SrcPort                 1
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "36279537-9a01-4260-94dd-9dce320fe454"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "9c100fdc-da77-416d-9c76-73f1b0d03a46"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "592f4a33-79a5-4162-895e-4d0b8ee66cfa"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "ea3b8786-df9d-4586-b2ed-73cdb7edbb46"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "97b2adf4-8222-4ada-b550-49a05052cb8e"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "eac557ce-0fd3-40c7-a0fd-79d874f6a521"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "b31cb0f1-264f-4c35-8924-91b95ceb7f46"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "efdcbed1-1958-466e-a8d9-411d36b9cde2"
+        }
+      }
+    }
+    Block {
+      BlockType               SubSystem
+      Name                    "SR1_model_J6"
+      Ports                   [0, 0, 0, 0, 0]
+      Position                [170, 460, 230, 490]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskPromptString        "ETC Slave ID"
+      MaskStyleString         "edit"
+      MaskTunableValueString  on
+      MaskEnableString        on
+      MaskVisibilityString    on
+      MaskVariables           "id=@1"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      MaskValueString         1
+      #GUID                   "73e2bba5-e090-428a-928d-28d5b463a832"
+      System {
+        Name                    "SR1_model_J6"
+        __CopyByReference       off
+        #GUID                   "73e2bba5-e090-428a-928d-28d5b463a832"
+        Block {
+          BlockType               SubSystem
+          Name                    "ControlWord2StatusWord"
+          Ports                   [1, 1, 0, 0, 0]
+          Position                [495, 44, 650, 86]
+          FontSize                10
+          ShowPortLabels          on
+          MaskType                "REX sequence"
+          MaskIconFrame           on
+          MaskIconOpaque          on
+          MaskIconRotate          "none"
+          MaskIconUnits           "autoscale"
+          #GUID                   "38318378-5ae2-42ef-8796-aeb18976b5aa"
+          System {
+            Name                    "ControlWord2StatusWord"
+            __CopyByReference       off
+            #GUID                   "38318378-5ae2-42ef-8796-aeb18976b5aa"
+            Block {
+              BlockType               Inport
+              Name                    "ControlWord"
+              Position                [75, 143, 105, 157]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "ed107924-23e1-48bc-b8f0-e58c7915707d"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "CNB1"
+              Ports                   [0, 1, 0, 0, 0]
+              Position                [835, 178, 860, 192]
+              SourceBlock             "mathlib/CNB"
+              ShowName                on
+              NamePlacement           ""
+              YCN                     on
+              #GUID                   "958e2865-50e7-4bb5-aaa3-b8fce5e8aaac"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBD"
+              Ports                   [1, 16, 0, 0, 0]
+              Position                [265, 20, 300, 275]
+              SourceBlock             "logiclib/BDHEXD"
+              ShowName                on
+              NamePlacement           ""
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "26ff94b5-592d-4101-b0f0-e52e9fa026b3"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "HEXDBM"
+              Ports                   [16, 1, 0, 0, 0]
+              Position                [895, 33, 930, 292]
+              SourceBlock             "logiclib/BMHEXD"
+              shift                   0
+              vtype                   "4: Long (I32)"
+              #GUID                   "b80eaef3-429e-4c70-adec-dd9c12e0a197"
+            }
+            Block {
+              BlockType               Reference
+              Name                    "SR"
+              Ports                   [2, 2, 0, 0, 0]
+              Position                [425, 88, 460, 112]
+              SourceBlock             "logiclib/SR"
+              ShowName                on
+              NamePlacement           ""
+              #GUID                   "710b61aa-d5af-4b24-9594-eb9adbae1762"
+            }
+            Block {
+              BlockType               Outport
+              Name                    "StatusWord"
+              Position                [1210, 158, 1240, 172]
+              Port                    1
+              OutDataTypeStr          "Inherit: auto"
+              Description             ""
+              FontSize                10
+              #GUID                   "8fafa281-ab68-4c74-83ea-64331f0f47fb"
+            }
+            Line {
+              SrcBlock                "CNB1"
+              SrcPort                 1
+              Points                  [5, 0]
+              #GUID                   "5f62e5e3-a284-423d-9361-37de2dea2e75"
+              Branch {
+                Points                  [0, -75]
+                DstBlock                "HEXDBM"
+                DstPort                 5
+                #GUID                   "ce4b6792-e691-47f0-954d-14e89ca4f9f9"
+              }
+              Branch {
+                DstBlock                "HEXDBM"
+                DstPort                 10
+                #GUID                   "4e8eac11-4db2-423c-a78a-3acde065fbf8"
+              }
+            }
+            Line {
+              SrcBlock                "ControlWord"
+              SrcPort                 1
+              DstBlock                "HEXDBD"
+              DstPort                 1
+              #GUID                   "1c9c1028-28c8-4960-a6a4-cf76b9ca26e5"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 1
+              Points                  [500, 0; 0, 30]
+              DstBlock                "HEXDBM"
+              DstPort                 2
+              #GUID                   "ae799d30-84fe-4240-ade6-cc2a21b0cae9"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 2
+              DstBlock                "HEXDBM"
+              DstPort                 1
+              #GUID                   "cb715f29-85dc-496f-89df-7492904b6da2"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 3
+              Points                  [490, 0; 0, 60]
+              DstBlock                "HEXDBM"
+              DstPort                 6
+              #GUID                   "a64ff5a6-60ad-46a7-80dc-2142ea1ed2ad"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 4
+              DstBlock                "HEXDBM"
+              DstPort                 3
+              #GUID                   "a5c379e7-85a8-4783-aa39-db77d2fbd6dc"
+            }
+            Line {
+              SrcBlock                "HEXDBD"
+              SrcPort                 8
+              Points                  [105, 0]
+              DstBlock                "SR"
+              DstPort                 2
+              #GUID                   "aab425e2-8991-4c20-b730-8e572220302c"
+            }
+            Line {
+              SrcBlock                "HEXDBM"
+              SrcPort                 1
+              DstBlock                "StatusWord"
+              DstPort                 1
+              #GUID                   "464d8da6-f993-431d-8609-63e00e96a5a1"
+            }
+            Line {
+              SrcBlock                "SR"
+              SrcPort                 1
+              DstBlock                "HEXDBM"
+              DstPort                 4
+              #GUID                   "b925030b-0810-4c63-9156-3717f7d4298f"
+            }
+            Annotation {
+              Position                [975, 65]
+              Text                    "switched on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d82db143-5779-4980-abf3-952cdddde370"
+            }
+            Annotation {
+              Position                [990, 50]
+              Text                    "ready to switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "492151ec-01a5-4788-a840-73d19c6fbcde"
+            }
+            Annotation {
+              Position                [990, 140]
+              Text                    "switch on disabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "efc513c7-a501-4c9c-9c5f-a035f65859a4"
+            }
+            Annotation {
+              Position                [990, 125]
+              Text                    "quickstop not active"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "53de0f28-d587-474c-9550-dabc7d223ffa"
+            }
+            Annotation {
+              Position                [965, 155]
+              Text                    "warning"
+              ForegroundColor         "orange"
+              #GUID                   "7a44ebf3-9b80-48d5-97da-29f3f02c5052"
+            }
+            Annotation {
+              Position                [980, 170]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "71e40ee6-d133-4afe-b0c2-6066c298ba5a"
+            }
+            Annotation {
+              Position                [1015, 185]
+              Text                    "remote (e.g. controled by CAN)"
+              ForegroundColor         "orange"
+              #GUID                   "4018a1ac-c7a1-429d-8eaf-40441a746ace"
+            }
+            Annotation {
+              Position                [970, 200]
+              Text                    "target reach"
+              ForegroundColor         "orange"
+              #GUID                   "820977f0-c211-4d77-b171-ebe4d73673bc"
+            }
+            Annotation {
+              Position                [985, 215]
+              Text                    "internal limit active"
+              ForegroundColor         "orange"
+              #GUID                   "f196623c-78df-4187-9828-d5d25b7a52cb"
+            }
+            Annotation {
+              Position                [1000, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "32e00af2-4136-4c4e-83a8-b417b8834a4c"
+            }
+            Annotation {
+              Position                [1000, 275]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              #GUID                   "97d46979-be74-443e-9e65-cfb30e96a055"
+            }
+            Annotation {
+              Position                [995, 230]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "51e947cf-6ad5-4024-b34a-4ccbbf4d5672"
+            }
+            Annotation {
+              Position                [995, 245]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              #GUID                   "b14f099e-97e2-4764-8efb-0b67f6461a7c"
+            }
+            Annotation {
+              Position                [990, 80]
+              Text                    "operation enabled"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "f4c64f53-da22-47ac-b376-421fe79861db"
+            }
+            Annotation {
+              Position                [1045, 95]
+              Text                    "fault (if also bit0-2 = true, fault reaction active)"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "78836755-2c55-43e2-8504-38df073c7fdb"
+            }
+            Annotation {
+              Position                [1010, 110]
+              Text                    "motor power voltage is on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "59580cee-5d8e-49b8-9840-e74612780976"
+            }
+            Annotation {
+              Position                [225, 35]
+              Text                    "switch on"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "d1278b53-e293-4e5f-a08e-e2e86b7cc4c0"
+            }
+            Annotation {
+              Position                [220, 50]
+              Text                    "enable voltage"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "5e4feebb-5e85-4b72-8f1b-fb407d4bcd2d"
+            }
+            Annotation {
+              Position                [215, 65]
+              Text                    "not quick stop"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "c6869dd2-2248-4cb0-8324-61a17f8eb0e4"
+            }
+            Annotation {
+              Position                [215, 80]
+              Text                    "enable operation"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "7ea09c4c-a6d4-482b-8866-a0c745a8aca7"
+            }
+            Annotation {
+              Position                [215, 110]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "9faf559f-510d-462f-9ca3-f0c63c06f263"
+            }
+            Annotation {
+              Position                [215, 125]
+              Text                    "mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8eb191ca-11d6-497d-925f-4e9e9eb33824"
+            }
+            Annotation {
+              Position                [225, 140]
+              Text                    "fault reset"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8dad7407-5950-4e00-8a37-c1091077c5c8"
+            }
+            Annotation {
+              Position                [210, 155]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "2b94da55-f272-41f9-a308-ef0c36ef5ed1"
+            }
+            Annotation {
+              Position                [210, 170]
+              Text                    "reserved"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "23166be5-dc1f-46b1-b7b2-bac5e4b42bbf"
+            }
+            Annotation {
+              Position                [215, 185]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "4c69b3eb-100e-4c46-9d4d-9cdadb5de582"
+            }
+            Annotation {
+              Position                [215, 200]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "e91c34a3-c697-48e4-82b5-928eb03db67f"
+            }
+            Annotation {
+              Position                [215, 215]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "bccc15bc-e78b-4e52-99a5-64cb0d6dc6c8"
+            }
+            Annotation {
+              Position                [215, 230]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "8dcfcca7-ad28-4d5d-b754-9b4807fa0bcd"
+            }
+            Annotation {
+              Position                [215, 245]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "ae740c6c-56ce-43e7-aa9e-c1aa07efdf47"
+            }
+            Annotation {
+              Position                [215, 260]
+              Text                    "vendor specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "de8addb4-157e-4b16-ac64-d224f41b565b"
+            }
+            Annotation {
+              Position                [170, 95]
+              Text                    "(operation start/enable) mode specific"
+              ForegroundColor         "orange"
+              BackgroundColor         "white"
+              #GUID                   "b56ad030-c317-48d0-9f91-33244aa74d57"
+            }
+          }
+        }
+        Block {
+          BlockType               From
+          Name                    "From"
+          Position                [135, 90, 330, 110]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O44i32"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "ed00dd38-b490-4a99-bd24-3405c9a08585"
+        }
+        Block {
+          BlockType               From
+          Name                    "From1"
+          Position                [135, 55, 330, 75]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O42u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "62062834-a7da-4932-b677-94f425c3cfc8"
+        }
+        Block {
+          BlockType               From
+          Name                    "From2"
+          Position                [135, 20, 330, 40]
+          ShowName                off
+          GotoTag                 "ETC__PI<id>O40u16"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "e0b8a209-a891-4b66-801f-69f6edad0e0a"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto"
+          Position                [830, 20, 1030, 40]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O55u8"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "46c57ccb-7bcf-4221-b459-efcbe81424d8"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto1"
+          Position                [830, 90, 1030, 110]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O58i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "8d85ddcb-55ac-4309-bc02-da0f4de677fe"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto2"
+          Position                [780, 125, 980, 145]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O62i32"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "bd849670-5641-4f88-85c4-cfb8467b40c2"
+        }
+        Block {
+          BlockType               Goto
+          Name                    "Goto3"
+          Position                [830, 55, 1030, 75]
+          ShowName                off
+          GotoTag                 "ETC__PO<id>O56u16"
+          TagVisibility           "local"
+          BackgroundColor         "yellow"
+          ForegroundColor         "black"
+          #GUID                   "7fbccc29-0aae-4af6-8f12-339dfe21f7ee"
+        }
+        Line {
+          SrcBlock                "ControlWord2StatusWord"
+          SrcPort                 1
+          DstBlock                "Goto3"
+          DstPort                 1
+          #GUID                   "2142bdd9-8b2a-4406-a64b-9875905a8f93"
+        }
+        Line {
+          SrcBlock                "From"
+          SrcPort                 1
+          DstBlock                "Goto1"
+          DstPort                 1
+          #GUID                   "8ac27bdf-e57e-424b-951a-b50bd8c23752"
+        }
+        Line {
+          SrcBlock                "From1"
+          SrcPort                 1
+          DstBlock                "ControlWord2StatusWord"
+          DstPort                 1
+          #GUID                   "5a372704-0032-4160-ab32-243d25ee5d79"
+        }
+        Line {
+          SrcBlock                "From2"
+          SrcPort                 1
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "e5d01a8c-9cd3-4ac3-afc8-7650dc6e71ec"
+        }
+        Annotation {
+          Position                [1035, 25]
+          Text                    "LifeCount"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "fb868781-f219-4212-be18-464e11a689c8"
+        }
+        Annotation {
+          Position                [1035, 60]
+          Text                    "StatusWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "7fd74317-4aa0-451f-bf60-b23cb57dbbcb"
+        }
+        Annotation {
+          Position                [1035, 95]
+          Text                    "ActPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "ff8e5fad-c867-4950-8d75-11844ca6d8d4"
+        }
+        Annotation {
+          Position                [1035, 135]
+          Text                    "ActVel"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "6a5a7f7f-d5ca-4483-a74b-b1699e65fbb3"
+        }
+        Annotation {
+          Position                [85, 25]
+          Text                    "SetTime"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "6908b478-2a69-40bd-962a-400474a03560"
+        }
+        Annotation {
+          Position                [70, 60]
+          Text                    "ControlWord"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "6c944045-0dd7-4962-8881-70c4de5d6dec"
+        }
+        Annotation {
+          Position                [80, 95]
+          Text                    "TargetPos"
+          HorizontalAlignment     "left"
+          VerticalAlignment       "top"
+          #ImgPth                 ""
+          BackgroundColor         [1, 1, 1]
+          ForegroundColor         "black"
+          BgOpacity               100
+          FontName                "Arial"
+          FontWeight              "normal"
+          FontAngle               "normal"
+          FontSize                10
+          Autosize                on
+          Width                   150
+          Height                  150
+          #GUID                   "8a4c94db-6185-4c07-a078-c662389d7c14"
+        }
+      }
+    }
+    Line {
+      SrcBlock                "CNI"
+      SrcPort                 1
+      Points                  [15, 0]
+      #GUID                   "dbc3d1cd-18f9-4946-aa09-63aa494a74ca"
+      Branch {
+        Points                  [0, 50]
+        #GUID                   "1dcf79cd-0187-4d05-a4dd-12a549ede04f"
+        Branch {
+          DstBlock                "Goto"
+          DstPort                 1
+          #GUID                   "868ad079-bd5c-4832-afe9-dfd9fcb54eae"
+        }
+        Branch {
+          Points                  [5, 0]
+          DstBlock                "Goto2"
+          DstPort                 1
+          #GUID                   "26f06512-ec7a-4d70-b029-69add0e3382e"
+        }
+      }
+      Branch {
+        DstBlock                "Goto1"
+        DstPort                 1
+        #GUID                   "a14ee480-9201-4e3d-8712-5b2acf03cb07"
+      }
+    }
+  }
+}

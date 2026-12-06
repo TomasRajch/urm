@@ -1,0 +1,17 @@
+{
+    "build": {
+        "_comment": "This file is used to configure the HMI builder, keys with underscore are not used by the HMI builder",
+        "_theme": "Set HMI theme for all HMI pages",
+        "theme": "",
+        "_js": "Add custom javascript files to all HMI pages",
+        "js": [],
+        "_css": "Add custom css files to all HMI pages",
+        "css": [],
+        "_assets": "Add custom assets to HMI",
+        "assets": [
+            "3D",
+            "resources"
+        ],
+        "version": 1
+    }
+}

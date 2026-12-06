@@ -1,0 +1,268 @@
+Library {
+  Name                    "staubli_library"
+  Version                 3.00
+  #RexVersion             "3.00.1 rev. 16079, Date 2024-03-04"
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  SavedCharacterEncoding  "UTF-8"
+  ShowPortLabels          on
+  MaskType                "REX sequence"
+  MaskIconFrame           on
+  MaskIconOpaque          on
+  MaskIconRotate          "none"
+  MaskIconUnits           "autoscale"
+  BlockDefaults {
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    NamePlacement           "normal"
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+    ShowName                on
+    Orientation             "right"
+  }
+  AnnotationDefaults {
+    HorizontalAlignment     "left"
+    VerticalAlignment       "middle"
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  LineDefaults {
+    FontName                "Arial"
+    FontSize                9
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  System {
+    Name                    "staubli_library"
+    Location                [424, 39, 890, 162]
+    #GUID                   "202e0c46-b7ba-44e5-86f4-9c03a3d7c6e2"
+    Block {
+      BlockType               SubSystem
+      Name                    "Rovnak1"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [85, 49, 195, 71]
+      FontSize                10
+      ShowPortLabels          on
+      MaskType                "REX sequence"
+      MaskIconFrame           on
+      MaskIconOpaque          on
+      MaskIconRotate          "none"
+      MaskIconUnits           "autoscale"
+      #GUID                   "2c79783c-691a-48a7-88a1-d6bf1bb0bd55"
+      System {
+        Name                    "Rovnak1"
+        __CopyByReference       off
+        Location                [140, 163, 796, 409]
+        #GUID                   "2c79783c-691a-48a7-88a1-d6bf1bb0bd55"
+        Block {
+          BlockType               Inport
+          Name                    "krivej"
+          Position                [45, 13, 75, 27]
+          Port                    1
+          FontSize                10
+          #GUID                   "76dca43f-d18e-4545-b242-9ac7b26dc900"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "CNB"
+          Ports                   [0, 1, 0, 0, 0]
+          Position                [490, 158, 510, 172]
+          SourceBlock             "mathlib/CNB"
+          YCN                     on
+          #GUID                   "a3bf5e54-edd1-4690-856f-fd4bb1f69b36"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "CNI"
+          Ports                   [0, 1, 0, 0, 0]
+          Position                [245, 33, 265, 47]
+          SourceBlock             "mathlib/CNI"
+          icn                     8
+          FontSize                10
+          vtype                   "4: Long (I32)"
+          #GUID                   "5e4b9fa9-9a1c-4c2e-853a-aec65e6cd753"
+        }
+        Block {
+          BlockType               From
+          Name                    "From26"
+          Position                [100, 23, 190, 37]
+          ShowName                off
+          GotoTag                 "ETC_S1_Status"
+          BackgroundColor         "yellow"
+          FontSize                10
+          #GUID                   "151cd24a-81ba-4d9d-8bf8-e9fc67743f1c"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "REL"
+          Ports                   [2, 1, 0, 0, 0]
+          Position                [280, 23, 305, 47]
+          SourceBlock             "mathlib/REL"
+          irel                    "2: inequality (!=)"
+          FontSize                10
+          #GUID                   "b541464b-cf27-4606-9bd9-85ad43a10c38"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "SHLD"
+          Ports                   [3, 1, 0, 0, 0]
+          Position                [440, 13, 480, 47]
+          SourceBlock             "analoglib/SHLD"
+          y0                      0
+          mode                    "2: Hold last value"
+          FontSize                10
+          #GUID                   "8ed467bf-9716-43cc-bb56-d3df977f2c60"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "TIMER_"
+          Ports                   [3, 3, 0, 0, 0]
+          Position                [340, 23, 380, 57]
+          SourceBlock             "logiclib/TIMER"
+          mode                    "3: Delayed OFF"
+          pt                      1
+          FontSize                10
+          #GUID                   "a181a9a8-8493-45ff-8cfe-791cc2c59daf"
+        }
+        Block {
+          BlockType               Reference
+          Name                    "TRND"
+          Ports                   [6, 5, 0, 0, 0]
+          Position                [540, 108, 585, 182]
+          SourceBlock             "arclib/TRND"
+          n                       4
+          l                       1000
+          btype                   "8: Double (F64)"
+          ptype1                  "1: Store"
+          ptype2                  "1: Store"
+          ptype3                  "1: Store"
+          ptype4                  "1: Store"
+          pfac                    1
+          afac                    0
+          arc                     0
+          id                      0
+          Title                   "Trend Title"
+          timesrc                 "1: CORETIMER"
+          ViewConfig              ""
+          SigNames                ""
+          #GUID                   "a18153a3-a972-4110-97a4-fbbc509079e4"
+        }
+        Block {
+          BlockType               Outport
+          Name                    "rovnej"
+          Position                [525, 23, 555, 37]
+          Port                    1
+          FontSize                10
+          #GUID                   "05dcfaa4-caca-458b-99ec-271e65b55639"
+        }
+        Line {
+          SrcBlock                "CNB"
+          SrcPort                 1
+          Points                  [10, 0]
+          DstBlock                "TRND"
+          DstPort                 5
+          #GUID                   "7276b311-e578-4e09-85dd-e28939be939b"
+        }
+        Line {
+          SrcBlock                "CNI"
+          SrcPort                 1
+          DstBlock                "REL"
+          DstPort                 2
+          #GUID                   "9c942763-0e4c-4fad-8402-2ff95e44df05"
+        }
+        Line {
+          SrcBlock                "From26"
+          SrcPort                 1
+          Points                  [30, 0]
+          #GUID                   "da5ad5d8-4c15-456e-bf8d-c52049223acd"
+          Branch {
+            DstBlock                "REL"
+            DstPort                 1
+            #GUID                   "7f685f81-bf97-41af-a5ae-fb7c8a57e11c"
+          }
+          Branch {
+            Points                  [0, 100]
+            DstBlock                "TRND"
+            DstPort                 2
+            #GUID                   "50abe369-a0f1-4bc8-bead-c9c59b3191c1"
+          }
+        }
+        Line {
+          SrcBlock                "REL"
+          SrcPort                 1
+          Points                  [15, 0]
+          DstBlock                "TIMER_"
+          DstPort                 1
+          #GUID                   "89cb2150-51fb-4f36-b8a6-f3aa561d3d90"
+        }
+        Line {
+          SrcBlock                "SHLD"
+          SrcPort                 1
+          Points                  [10, 0]
+          #GUID                   "8df8a6a2-129f-4a31-81e7-532b12c2ada5"
+          Branch {
+            Points                  [0, 120]
+            DstBlock                "TRND"
+            DstPort                 4
+            #GUID                   "c9e099e7-6138-4026-8b80-5d33df4debd2"
+          }
+          Branch {
+            DstBlock                "rovnej"
+            DstPort                 1
+            #GUID                   "e211d391-b04a-4b12-84ab-771a127e8990"
+          }
+        }
+        Line {
+          SrcBlock                "TIMER_"
+          SrcPort                 1
+          Points                  [25, 0]
+          #GUID                   "90a2ebe9-15cc-4257-b9e3-05aed4c95ea3"
+          Branch {
+            DstBlock                "SHLD"
+            DstPort                 2
+            #GUID                   "2b3fa7b0-1871-4208-ae1e-2a0f62c2f47d"
+          }
+          Branch {
+            Points                  [0, 110]
+            DstBlock                "TRND"
+            DstPort                 3
+            #GUID                   "0342d0ba-fb03-4561-a278-72736973f433"
+          }
+        }
+        Line {
+          SrcBlock                "krivej"
+          SrcPort                 1
+          Points                  [20, 0]
+          #GUID                   "b53ce798-953c-48c0-9c97-788897f23953"
+          Branch {
+            DstBlock                "SHLD"
+            DstPort                 1
+            #GUID                   "b9ff4f76-27a8-4d7c-8763-e1c12bb1b634"
+          }
+          Branch {
+            Points                  [0, 100]
+            DstBlock                "TRND"
+            DstPort                 1
+            #GUID                   "6ccae529-f90a-4945-9a5c-72721486dc74"
+          }
+        }
+      }
+    }
+    Annotation {
+      Position                [10, 10]
+      Text                    "kvůli rozsahu v poloze, který tickne při spuštění robotu \nviz obr. AXISPLINE_SHLD.png (projektový adresář)"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontWeight              "bold"
+      FontSize                10
+      #GUID                   "9d6fff32-3952-42ab-a527-275d34d96b09"
+    }
+  }
+}

@@ -1,0 +1,1396 @@
+Model {
+  Name                    "task_record"
+  Version                 3.00
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  ShowPortLabels          on
+  SavedCharacterEncoding  "UTF-8"
+  MaskType                "REX sequence"
+  MaskIconFrame           on
+  MaskIconOpaque          on
+  MaskIconRotate          "none"
+  MaskIconUnits           "autoscale"
+  BlockDefaults {
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    NamePlacement           "normal"
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+    ShowName                on
+    Orientation             "right"
+  }
+  AnnotationDefaults {
+    HorizontalAlignment     "left"
+    VerticalAlignment       "middle"
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  LineDefaults {
+    FontName                "Arial"
+    FontSize                9
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  System {
+    Name                    "task_record"
+    #GUID                   65691aa0-728a-4c53-b185-f5c79443edee
+    Block {
+      BlockType               Inport
+      Name                    "AXES_pos"
+      Position                [90, 853, 120, 867]
+      Port                    1
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   7424bc6f-bd40-4209-94d1-01f74bee238b
+    }
+    Block {
+      BlockType               Inport
+      Name                    "GROUP_pos"
+      Position                [90, 813, 120, 827]
+      Port                    2
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   2be4b6db-b099-4b35-8f2d-1eda6a86d821
+    }
+    Block {
+      BlockType               Inport
+      Name                    "TeachPointsFilenameContinual"
+      Position                [965, 243, 995, 257]
+      Port                    3
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   f53b2a79-4a7c-4fc0-8066-e5c51e805978
+    }
+    Block {
+      BlockType               Inport
+      Name                    "baseComp"
+      Position                [965, 368, 995, 382]
+      Port                    4
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   9b2fe25a-36cb-41dd-a3a8-176547eed341
+    }
+    Block {
+      BlockType               Inport
+      Name                    "endEffComp"
+      Position                [1225, 368, 1255, 382]
+      Port                    5
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   9b57fa00-4010-4aa8-afa8-74060564ac79
+    }
+    Block {
+      BlockType               Inport
+      Name                    "endEffComp_index"
+      Position                [90, 663, 120, 677]
+      Port                    6
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   4a472f07-b8bc-4317-a8ca-8e55779f5698
+    }
+    Block {
+      BlockType               Inport
+      Name                    "LaserTouchProbe_TCPmeasValid"
+      Position                [90, 623, 120, 637]
+      Port                    7
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   be29dcc7-d539-4379-9f80-5ff496cd4fd1
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNB"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1395, 1083, 1415, 1097]
+      SourceBlock             "mathlib/CNB"
+      YCN                     on
+      #GUID                   316fdad1-a8ce-4949-a48a-5acadd326771
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNB_APP_bSplineFilter_feedrateMODE"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1315, 503, 1335, 517]
+      SourceBlock             "mathlib/CNB"
+      YCN                     off
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   5abe25a7-6739-49f6-b4bd-f1d4d133295f
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNB_APP_filterType"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 573, 990, 587]
+      SourceBlock             "mathlib/CNB"
+      YCN                     off
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   51b75820-4f38-42ad-9114-30c6149ca06a
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNB_runRecording"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [905, 953, 925, 967]
+      SourceBlock             "mathlib/CNB"
+      YCN                     off
+      BackgroundColor         "magenta"
+      FontSize                10
+      #GUID                   a261b837-70e1-41f8-92c2-80765b3dd1fa
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNI"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [170, 673, 190, 687]
+      SourceBlock             "mathlib/CNI"
+      icn                     1
+      #GUID                   03c0432d-1f9d-4b44-b7af-83847407c0b7
+       vtype    "4: Long (I32)"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNI1"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [185, 898, 205, 912]
+      SourceBlock             "mathlib/CNI"
+      icn                     0
+      FontSize                10
+      #GUID                   9a375f80-52e2-4a38-8f50-890182b53157
+       vtype    "4: Long (I32)"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNI2"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [500, 898, 520, 912]
+      SourceBlock             "mathlib/CNI"
+      icn                     12
+      FontSize                10
+      #GUID                   6bc032df-4ab9-47b6-9634-5b852416af4b
+       vtype    "4: Long (I32)"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNI6"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [365, 898, 385, 912]
+      SourceBlock             "mathlib/CNI"
+      icn                     6
+      FontSize                10
+      #GUID                   8d748e40-b730-4df4-a323-5508b5ec3d30
+       vtype    "4: Long (I32)"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [310, 593, 330, 607]
+      SourceBlock             "mathlib/CNR"
+      ycn                     -1
+      FontSize                10
+      #GUID                   03df5aae-74c9-44ca-a571-d60d7450437e
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR1"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1120, 853, 1140, 867]
+      SourceBlock             "mathlib/CNR"
+      ycn                     1
+      #GUID                   9a94ccd2-2b1c-41a3-84ed-38e1c76d59ec
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR2"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1180, 853, 1200, 867]
+      SourceBlock             "mathlib/CNR"
+      ycn                     -1
+      FontSize                10
+      #GUID                   45eb504c-5f16-4aef-b8c6-3d5b33d8c4e0
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR3"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1180, 928, 1200, 942]
+      SourceBlock             "mathlib/CNR"
+      ycn                     1
+      #GUID                   333b363f-944d-428a-8c3b-6da07a575e65
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_APP_bSplineFilter_feedrate_ORIENT_amax"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1620, 613, 1640, 627]
+      SourceBlock             "mathlib/CNR"
+      ycn                     60
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   2ddd72d5-c77f-4372-a684-b495a6843f34
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_APP_bSplineFilter_feedrate_ORIENT_vmax"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1620, 573, 1640, 587]
+      SourceBlock             "mathlib/CNR"
+      ycn                     20
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   7359e6f9-9a62-4933-b0f8-f435189f4b52
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_APP_bSplineFilter_feedrate_TRANS_amax"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1620, 533, 1640, 547]
+      SourceBlock             "mathlib/CNR"
+      ycn                     50
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   7296d312-a339-4ec9-a6cf-764ee0e0d71a
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_APP_bSplineFilter_feedrate_TRANS_vmax"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1620, 498, 1640, 512]
+      SourceBlock             "mathlib/CNR"
+      ycn                     30
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   8910c0a1-c905-4fb8-9b6d-78dca64758ae
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_APP_velFactor"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 493, 990, 507]
+      SourceBlock             "mathlib/CNR"
+      ycn                     100
+      BackgroundColor         "orange"
+      FontSize                10
+      #GUID                   aedbd0c7-4694-4aee-91c6-2500d15956c8
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNS_APP_panasonicDistanceMeterCalibration_warning"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1865, 298, 1885, 312]
+      SourceBlock             "stringlib/CNS"
+      scv                     ""
+      nmax                    0
+      BackgroundColor         "yellow"
+      FontSize                10
+      #GUID                   7cbe937a-ce62-4d8b-be54-9c08e33b6e1e
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNS_APP_trajGen_warning"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 288, 990, 302]
+      SourceBlock             "stringlib/CNS"
+      scv                     ""
+      nmax                    0
+      BackgroundColor         "yellow"
+      FontSize                10
+      #GUID                   91ecf05e-dd63-443d-8c82-223570d2f4b2
+      #SignalWatchMask        01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "DIV"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [1180, 883, 1205, 907]
+      SourceBlock             "mathlib/DIV"
+      yerr                    1
+      #GUID                   54a5b8d0-af83-491d-a063-c27503aebb5c
+    }
+    Block {
+      BlockType               Display
+      Name                    "Display"
+      Position                [1455, 168, 1535, 192]
+      ShowName                off
+      Format                  "Best fit"
+      Decimation              1
+      Suffix                  ""
+      DispValue               ""
+      #GUID                   a6ebdcff-796a-4d97-8180-7e221d699e41
+      #SignalWatchMask        10
+    }
+    Block {
+      BlockType               Display
+      Name                    "Display1"
+      Position                [1455, 113, 1535, 137]
+      ShowName                off
+      Format                  "Best fit"
+      Decimation              1
+      Suffix                  ""
+      DispValue               ""
+      #GUID                   aeced93b-41b3-4aa9-8096-8cd307c6d150
+      #SignalWatchMask        10
+    }
+    Block {
+      BlockType               Display
+      Name                    "Display2"
+      Position                [1455, 239, 1735, 261]
+      ShowName                off
+      Format                  "Best fit"
+      Decimation              1
+      Suffix                  ""
+      DispValue               ""
+      #GUID                   30793c0d-da34-4e4c-86e5-574f2eaeaa50
+      #SignalWatchMask        10
+    }
+    Block {
+      BlockType               Display
+      Name                    "Display3"
+      Position                [2350, 163, 2430, 187]
+      ShowName                off
+      Format                  "Best fit"
+      Decimation              1
+      Suffix                  ""
+      DispValue               ""
+      #GUID                   554a95ad-5372-478b-8624-095209245f12
+      #SignalWatchMask        10
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1100, 158, 1125, 172]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      #GUID                   04eeed4f-675f-409a-bde8-fc8f654678c6
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_1"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1100, 193, 1125, 207]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      #GUID                   7ba9a4b0-c39c-4713-8b77-16447c77c910
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_2"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1445, 953, 1470, 967]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "2: Falling edge"
+      FontSize                10
+      #GUID                   a4149a35-8698-4cd6-be7c-ee9259e61a39
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_3"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [2060, 153, 2085, 167]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      #GUID                   8e322f8b-3022-4844-970e-611426f840c7
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_4"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [2060, 188, 2085, 202]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      #GUID                   5781b70f-c97e-4ce9-8162-66cc35d3dd74
+    }
+    Block {
+      BlockType               From
+      Name                    "From22"
+      Position                [1030, 893, 1150, 907]
+      ShowName                off
+      GotoTag                 "taskPeriod"
+      BackgroundColor         "lightBlue"
+      FontSize                10
+      #GUID                   ec0d016f-d422-49d0-99b4-42377bcf40fa
+    }
+    Block {
+      BlockType               From
+      Name                    "From26"
+      Position                [325, 728, 445, 742]
+      ShowName                off
+      GotoTag                 "recordedTime"
+      BackgroundColor         "lightBlue"
+      FontSize                10
+      #GUID                   2653495c-100b-48ca-a0f5-6e00c08e6e16
+    }
+    Block {
+      BlockType               Goto
+      Name                    "Goto20"
+      Position                [1300, 992, 1390, 1008]
+      ShowName                off
+      GotoTag                 "recordedTime"
+      TagVisibility           "local"
+      BackgroundColor         "lightBlue"
+      FontSize                10
+      #GUID                   5fdc04d4-95ae-477c-9bca-7972c59b99ed
+    }
+    Block {
+      BlockType               Goto
+      Name                    "Goto_69"
+      Position                [155, 58, 235, 72]
+      ShowName                off
+      NamePlacement           ""
+      GotoTag                 "taskPeriod"
+      TagVisibility           "global"
+      BackgroundColor         "lightBlue"
+      FontSize                10
+      #GUID                   c09c2acf-26d8-4cd4-9ade-c3430468024a
+    }
+    Block {
+      BlockType               Reference
+      Name                    "INTE"
+      Ports                   [5, 4, 0, 0, 0]
+      Position                [1275, 838, 1315, 902]
+      SourceBlock             "analoglib/INTE"
+      ymin                    0
+      ymax                    "1e10"
+      FontSize                10
+      #GUID                   2501f57f-ed45-4e74-bbb8-456fe86fb553
+      #SignalWatchMask        ff01
+       SAT    "off"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MP_APP_donePanasonicDistanceMeterCalibration"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1865, 188, 1880, 202]
+      SourceBlock             "genlib/MP"
+      BSTATE                  off
+      pwidth                  1
+      RPTF                    off
+      BackgroundColor         "yellow"
+      FontSize                10
+      #GUID                   ac72b5ce-02b4-416d-9b18-f36566f4dc8a
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MP_APP_doneTrajGen"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 193, 985, 207]
+      SourceBlock             "genlib/MP"
+      BSTATE                  off
+      pwidth                  1
+      RPTF                    off
+      BackgroundColor         "yellow"
+      FontSize                10
+      #GUID                   cbf5c651-a973-406f-be8c-bca399ec35b1
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MP_APP_running"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 118, 985, 132]
+      SourceBlock             "genlib/MP"
+      BSTATE                  off
+      pwidth                  3
+      RPTF                    on
+      BackgroundColor         "yellow"
+      FontSize                10
+      #GUID                   7ced31c7-277f-42f7-9781-8a2866d0e190
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MP_startPanasonicDistanceMeterCalibration"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1865, 153, 1880, 167]
+      SourceBlock             "genlib/MP"
+      BSTATE                  off
+      pwidth                  1
+      RPTF                    off
+      FontSize                10
+      BackgroundColor         "magenta"
+      #GUID                   ce33d8fe-4f0f-4f0a-9878-203becefa1d3
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MP_startTrajGen"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [970, 158, 985, 172]
+      SourceBlock             "genlib/MP"
+      BSTATE                  off
+      pwidth                  1
+      RPTF                    off
+      FontSize                10
+      BackgroundColor         "magenta"
+      #GUID                   c5cbae76-6aa3-453f-869c-618aa89df3f8
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MUL_recordedTime"
+      Ports                   [2, 1, 0, 0, 0]
+      Position                [1230, 988, 1255, 1012]
+      SourceBlock             "mathlib/MUL"
+      FontSize                10
+      #GUID                   ddb4230c-da70-43c6-bcb1-4e37a9290919
+      #SignalWatchMask        07
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_DSASET5"
+      Ports                   [8, 3, 0, 0, 0]
+      Position                [1445, 727, 1490, 848]
+      SourceBlock             "matrixlib/MX_DSASET"
+      #GUID                   a0e468e5-dd93-4686-92b6-55a584083493
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_DSASET_genCoords"
+      Ports                   [8, 3, 0, 0, 0]
+      Position                [405, 852, 450, 973]
+      SourceBlock             "matrixlib/MX_DSASET"
+      FontSize                10
+      #GUID                   ace69844-5608-4bc8-82d2-a0ec478d9afc
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_DSASET_jointCoords"
+      Ports                   [8, 3, 0, 0, 0]
+      Position                [235, 852, 280, 973]
+      SourceBlock             "matrixlib/MX_DSASET"
+      FontSize                10
+      #GUID                   2873b4d2-6c54-4a4b-aaff-7204bddf4347
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_DSASET_time"
+      Ports                   [8, 3, 0, 0, 0]
+      Position                [545, 852, 590, 973]
+      SourceBlock             "matrixlib/MX_DSASET"
+      FontSize                10
+      #GUID                   a172cf43-6a03-4f15-b1f1-e20bdd5e15a9
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_MAT_data"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1355, 743, 1385, 757]
+      SourceBlock             "matrixlib/MX_MAT"
+      m                       14
+      n                       15000
+      ld                      0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   a5f74243-0df1-47ff-9200-6a40f2985cdc
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_VEC"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [180, 868, 210, 882]
+      SourceBlock             "matrixlib/MX_VEC"
+      n                       14
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   7b6e1fcd-dab9-4d7f-a3de-3209690dec25
+    }
+    Block {
+      BlockType               Reference
+      Name                    "NOT_2"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1185, 818, 1210, 832]
+      SourceBlock             "logiclib/NOT"
+      #GUID                   c7d9df05-a7d0-4580-a4d2-8de02be3b676
+    }
+    Block {
+      BlockType               Reference
+      Name                    "REL"
+      Ports                   [2, 1, 0, 0, 0]
+      Position                [230, 663, 255, 687]
+      SourceBlock             "mathlib/REL"
+      irel                    "1: equality (==)"
+      #GUID                   2106facf-d8eb-444f-ac7d-8ca7dc463610
+    }
+    Block {
+      BlockType               Reference
+      Name                    "REXLANG_GetPeriod"
+      Ports                   [18, 17, 0, 0, 0]
+      Position                [40, 43, 90, 227]
+      SourceBlock             "speclib/REXLANG"
+      srcname                 "REXLANG_GetPeriod.c"
+      srctype                 "1: C-like"
+      debug                   "3: Full check"
+      stack                   0
+      strs                    0
+      p0                      ""
+      p1                      ""
+      p2                      ""
+      p3                      ""
+      p4                      ""
+      p5                      ""
+      p6                      ""
+      p7                      ""
+      p8                      ""
+      p9                      ""
+      p10                     ""
+      p11                     ""
+      p12                     ""
+      p13                     ""
+      p14                     ""
+      p15                     ""
+      #RTFlags                1025
+      FontSize                10
+      #GUID                   2fe90bd3-bbf1-44d0-b3a2-703818fad442
+      #SignalWatchMask        ffffffff070000
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOI"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1360, 843, 1385, 857]
+      SourceBlock             "mathlib/RTOI"
+      #GUID                   5e830c27-1eb9-48fa-8a5b-300ed73a7ab9
+       vtype    "4: Long (I32)"
+       SAT    "on"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOV"
+      Ports                   [9, 1, 0, 0, 0]
+      Position                [470, 717, 515, 813]
+      SourceBlock             "matrixlib/RTOV"
+      nmax                    2
+      offset                  0
+      n                       8
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   c3b8b124-abf0-42c0-a902-845aeb4965a0
+      #SignalWatchMask        ff03
+    }
+    Block {
+      BlockType               Reference
+      Name                    "SR_APP_runPanasonicDistanceMeterCalibration"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [2260, 168, 2295, 192]
+      SourceBlock             "logiclib/SR"
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   1c4fbb83-abb6-4df7-b51d-8bff367ec907
+    }
+    Block {
+      BlockType               Reference
+      Name                    "SR_APP_runTrajGen"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [1365, 173, 1400, 197]
+      SourceBlock             "logiclib/SR"
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   deb3308c-e9a0-4630-ab18-b24e9e66c2c5
+      #SignalWatchMask        0f
+    }
+    Block {
+      BlockType               Reference
+      Name                    "SSW"
+      Ports                   [3, 1, 0, 0, 0]
+      Position                [395, 648, 425, 682]
+      SourceBlock             "analoglib/SSW"
+      #GUID                   f4817aae-0cd3-4e55-a8a2-ea4f00517ed0
+    }
+    Block {
+      BlockType               Reference
+      Name                    "TIMER_"
+      Ports                   [3, 3, 0, 0, 0]
+      Position                [1535, 953, 1575, 987]
+      SourceBlock             "logiclib/TIMER"
+      mode                    "3: Delayed OFF"
+      pt                      1
+      FontSize                10
+      #GUID                   b779c554-39e8-4e3f-9d54-f95dc5917635
+    }
+    Block {
+      BlockType               Reference
+      Name                    "TRND"
+      Ports                   [6, 5, 0, 0, 0]
+      Position                [1450, 1038, 1495, 1112]
+      SourceBlock             "arclib/TRND"
+      n                       4
+      l                       1000
+      btype                   "8: Double (F64)"
+      ptype1                  "1: Store"
+      ptype2                  "1: Store"
+      ptype3                  "1: Store"
+      ptype4                  "1: Store"
+      pfac                    1
+      afac                    0
+      arc                     0
+      id                      0
+      Title                   "Trend Title"
+      timesrc                 "1: CORETIMER"
+      ViewConfig              ""
+      #GUID                   7ed1e330-0540-425d-aea3-846079276713
+       SigNames    ""
+    }
+    Block {
+      BlockType               Reference
+      Name                    "TRNDV_ACS_MCS"
+      Ports                   [3, 1, 0, 0, 0]
+      Position                [935, 1153, 980, 1187]
+      SourceBlock             "arclib/TRNDV"
+      n                       8
+      l                       1000
+      btype                   "8: Double (F64)"
+      pfac                    1
+      afac                    0
+      arc                     0
+      id                      1
+      Title                   "Trend Title"
+      timesrc                 "1: CORETIMER"
+      ViewConfig              ""
+      FontSize                10
+      #GUID                   c7ca1d42-10c7-48aa-b3db-2859b554126c
+       SigNames    ""
+    }
+    Block {
+      BlockType               Reference
+      Name                    "VTOR32"
+      Ports                   [1, 32, 0, 0, 0]
+      Position                [1010, 1068, 1070, 1402]
+      SourceBlock             "matrixlib/VTOR32"
+      n                       32
+      offset                  0
+      etype                   "8: Double (F64)"
+      #GUID                   91cbd633-8a21-44f1-93a4-52c79009f960
+      #SignalWatchMask        ffffffff01
+    }
+    Block {
+      BlockType               Reference
+      Name                    "VTOR_APP_baseComp"
+      Ports                   [1, 8, 0, 0, 0]
+      Position                [1085, 332, 1130, 418]
+      SourceBlock             "matrixlib/VTOR"
+      n                       6
+      offset                  0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   f82e35d3-aac9-4a7b-ade8-168165929674
+    }
+    Block {
+      BlockType               Reference
+      Name                    "VTOR_APP_endEffComp"
+      Ports                   [1, 8, 0, 0, 0]
+      Position                [1325, 332, 1370, 418]
+      SourceBlock             "matrixlib/VTOR"
+      n                       6
+      offset                  0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      BackgroundColor         "orange"
+      #GUID                   9f1df800-ac2c-40d4-b6f6-ab53fdf33512
+    }
+    Block {
+      BlockType               Outport
+      Name                    "recordedData"
+      Position                [1655, 783, 1685, 797]
+      Port                    1
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   0a415f82-df2b-406c-b458-1ce1b1d0aba6
+    }
+    Block {
+      BlockType               Outport
+      Name                    "saveRecordedData"
+      Position                [1655, 953, 1685, 967]
+      Port                    2
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "darkGreen"
+      FontSize                10
+      #GUID                   74ea8dc6-95b0-4273-8c7b-9a9009d7e8b9
+    }
+    Line {
+      SrcBlock                "AXES_pos"
+      SrcPort                 1
+      DstBlock                "MX_DSASET_jointCoords"
+      DstPort                 1
+      #GUID                   cdeb128c-21ed-4501-803b-521800e103ed
+    }
+    Line {
+      SrcBlock                "CNB"
+      SrcPort                 1
+      DstBlock                "TRND"
+      DstPort                 5
+      #GUID                   5ae5bd2f-32b0-47c0-948c-4e2a938fd085
+    }
+    Line {
+      SrcBlock                "CNB_runRecording"
+      SrcPort                 1
+      Points                  [90, 0]
+      #GUID                   36f91f2d-a118-42a8-ab54-00ededc3dfff
+      Branch {
+        DstBlock                "EDGE_2"
+        DstPort                 1
+        #GUID                   0748ae24-623c-43b5-b669-ae886ef28bf7
+      }
+      Branch {
+        Points                  [0, -135; 145, 0]
+        #GUID                   c0ca194b-c206-4a2b-ad5a-6ca0b6d8cba0
+        Branch {
+          Points                  [0, -15; 95, 0]
+          DstBlock                "INTE"
+          DstPort                 2
+          #GUID                   1b2aef8d-ef5f-4792-b4c3-3a6b7aeeb4ff
+        }
+        Branch {
+          DstBlock                "NOT_2"
+          DstPort                 1
+          #GUID                   30183ee9-3e13-45a6-95c8-834848a1ac63
+        }
+      }
+    }
+    Line {
+      SrcBlock                "CNI"
+      SrcPort                 1
+      DstBlock                "REL"
+      DstPort                 2
+      #GUID                   e23d2170-5d0d-422e-b0d8-eb80d5bfa9b6
+    }
+    Line {
+      SrcBlock                "CNI1"
+      SrcPort                 1
+      DstBlock                "MX_DSASET_jointCoords"
+      DstPort                 4
+      #GUID                   e0ee1ee2-d8d5-448f-934e-f57f15e4b3a9
+    }
+    Line {
+      SrcBlock                "CNI2"
+      SrcPort                 1
+      DstBlock                "MX_DSASET_time"
+      DstPort                 4
+      #GUID                   c331a93c-8bbe-474a-8973-1c111e936f49
+    }
+    Line {
+      SrcBlock                "CNI6"
+      SrcPort                 1
+      DstBlock                "MX_DSASET_genCoords"
+      DstPort                 4
+      #GUID                   5c0bdca3-d6cf-40ff-8b16-e259fe364925
+    }
+    Line {
+      SrcBlock                "CNR"
+      SrcPort                 1
+      Points                  [45, 0]
+      DstBlock                "SSW"
+      DstPort                 1
+      #GUID                   df7bd68a-9e2f-4992-977e-59ae2ed50035
+    }
+    Line {
+      SrcBlock                "CNR1"
+      SrcPort                 1
+      Points                  [20, 0]
+      DstBlock                "DIV"
+      DstPort                 1
+      #GUID                   99548c4b-dace-4ae9-b93f-716fe2bed850
+    }
+    Line {
+      SrcBlock                "CNR2"
+      SrcPort                 1
+      Points                  [15, 0; 0, 20]
+      DstBlock                "INTE"
+      DstPort                 4
+      #GUID                   b69b0169-386b-42df-8dfb-dc3f556ffe6e
+    }
+    Line {
+      SrcBlock                "CNR3"
+      SrcPort                 1
+      Points                  [55, 0]
+      DstBlock                "INTE"
+      DstPort                 5
+      #GUID                   cf7c17e1-2c87-41e3-a5a6-159ecc39f568
+    }
+    Line {
+      SrcBlock                "DIV"
+      SrcPort                 1
+      Points                  [35, 0; 0, -40]
+      DstBlock                "INTE"
+      DstPort                 1
+      #GUID                   c25dbb50-fa52-4de0-95b7-d9e64eeb59c9
+    }
+    Line {
+      SrcBlock                "EDGE_"
+      SrcPort                 1
+      Points                  [220, 0]
+      DstBlock                "SR_APP_runTrajGen"
+      DstPort                 1
+      #GUID                   8168e9b0-014d-426e-9a74-37b29c6d5c36
+    }
+    Line {
+      SrcBlock                "EDGE_1"
+      SrcPort                 1
+      Points                  [190, 0; 0, -10]
+      DstBlock                "SR_APP_runTrajGen"
+      DstPort                 2
+      #GUID                   84999b4d-3736-4158-91d0-9ed2c6d29177
+    }
+    Line {
+      SrcBlock                "EDGE_2"
+      SrcPort                 1
+      DstBlock                "TIMER_"
+      DstPort                 1
+      #GUID                   85f0590c-c6e7-4a1e-8f97-bd66c08ca811
+    }
+    Line {
+      SrcBlock                "EDGE_3"
+      SrcPort                 1
+      Points                  [155, 0]
+      DstBlock                "SR_APP_runPanasonicDistanceMeterCalibration"
+      DstPort                 1
+      #GUID                   26c43b31-ecc7-4c7c-91f4-5781558b74e8
+    }
+    Line {
+      SrcBlock                "EDGE_4"
+      SrcPort                 1
+      Points                  [125, 0; 0, -10]
+      DstBlock                "SR_APP_runPanasonicDistanceMeterCalibration"
+      DstPort                 2
+      #GUID                   1bfc382e-9021-4ded-8c4d-eecf50cfd5b2
+    }
+    Line {
+      SrcBlock                "From22"
+      SrcPort                 1
+      Points                  [5, 0]
+      #GUID                   e2202214-6993-4aaa-8dff-f8d31bb2ad90
+      Branch {
+        DstBlock                "DIV"
+        DstPort                 2
+        #GUID                   ca095370-5c2b-4a89-ac03-48ee5ecb1071
+      }
+      Branch {
+        Points                  [0, 105]
+        DstBlock                "MUL_recordedTime"
+        DstPort                 2
+        #GUID                   8d7ebb1c-b071-45e7-ac65-8d773dd430f8
+      }
+    }
+    Line {
+      SrcBlock                "From26"
+      SrcPort                 1
+      DstBlock                "RTOV"
+      DstPort                 2
+      #GUID                   a8f60156-5ee9-49de-af0e-164afa08f9d2
+    }
+    Line {
+      SrcBlock                "GROUP_pos"
+      SrcPort                 1
+      Points                  [265, 0]
+      DstBlock                "MX_DSASET_genCoords"
+      DstPort                 1
+      #GUID                   065f95e5-ba00-4653-b524-86e04923aeb7
+    }
+    Line {
+      SrcBlock                "INTE"
+      SrcPort                 1
+      Points                  [10, 0]
+      #GUID                   958e6c9c-1a80-4ce7-9e6d-66ec4f0bd3a8
+      Branch {
+        Points                  [0, 120; -115, 0]
+        DstBlock                "MUL_recordedTime"
+        DstPort                 1
+        #GUID                   6e38a588-cba3-4fa2-a087-33ee69583cf8
+      }
+      Branch {
+        DstBlock                "RTOI"
+        DstPort                 1
+        #GUID                   d0602531-ace6-4325-b34f-6d7309ad5073
+      }
+    }
+    Line {
+      SrcBlock                "LaserTouchProbe_TCPmeasValid"
+      SrcPort                 1
+      Points                  [245, 0; 0, 35]
+      DstBlock                "SSW"
+      DstPort                 2
+      #GUID                   84523a33-4b44-4956-8172-6d8a14364849
+    }
+    Line {
+      SrcBlock                "MP_APP_donePanasonicDistanceMeterCalibration"
+      SrcPort                 1
+      DstBlock                "EDGE_4"
+      DstPort                 1
+      #GUID                   5956d113-f409-460b-857a-58d3fa662209
+    }
+    Line {
+      SrcBlock                "MP_APP_doneTrajGen"
+      SrcPort                 1
+      DstBlock                "EDGE_1"
+      DstPort                 1
+      #GUID                   e6a1e9fd-2d0f-49eb-8f3b-153afdd94b2c
+    }
+    Line {
+      SrcBlock                "MP_APP_running"
+      SrcPort                 1
+      DstBlock                "Display1"
+      DstPort                 1
+      #GUID                   6d73b688-92c6-4d28-b246-107c0c896f67
+    }
+    Line {
+      SrcBlock                "MP_startPanasonicDistanceMeterCalibration"
+      SrcPort                 1
+      DstBlock                "EDGE_3"
+      DstPort                 1
+      #GUID                   15e0352c-d71b-48f7-9131-e5de88e7cb0a
+    }
+    Line {
+      SrcBlock                "MP_startTrajGen"
+      SrcPort                 1
+      DstBlock                "EDGE_"
+      DstPort                 1
+      #GUID                   d0c20d28-4ff8-4cf7-9e3b-86f814805c6b
+    }
+    Line {
+      SrcBlock                "MUL_recordedTime"
+      SrcPort                 1
+      Points                  [10, 0]
+      #GUID                   d763e3d7-3947-4d67-9d4c-f50bf2fe424b
+      Branch {
+        DstBlock                "Goto20"
+        DstPort                 1
+        #GUID                   f3409eba-74b2-48d8-a70e-9fade4c9dead
+      }
+      Branch {
+        Points                  [0, 60]
+        DstBlock                "TRND"
+        DstPort                 2
+        #GUID                   fe620482-f0e4-4aac-b71a-fc0f3b0bb429
+      }
+    }
+    Line {
+      SrcBlock                "MX_DSASET5"
+      SrcPort                 2
+      DstBlock                "recordedData"
+      DstPort                 1
+      #GUID                   0ba5f5b7-a0bc-40b6-bd8e-1162dcdbe6e9
+    }
+    Line {
+      SrcBlock                "MX_DSASET_genCoords"
+      SrcPort                 2
+      Points                  [10, 0; 0, -40]
+      DstBlock                "MX_DSASET_time"
+      DstPort                 2
+      #GUID                   7e3e3601-0aed-4d13-b254-0c53a564beef
+    }
+    Line {
+      SrcBlock                "MX_DSASET_jointCoords"
+      SrcPort                 2
+      Points                  [60, 0; 0, -40]
+      DstBlock                "MX_DSASET_genCoords"
+      DstPort                 2
+      #GUID                   82d0b3be-1dd7-48ca-81b6-6f9589063ec9
+    }
+    Line {
+      SrcBlock                "MX_DSASET_time"
+      SrcPort                 2
+      Points                  [250, 0]
+      #GUID                   de3742e5-0838-48ab-b44c-90ab959e8c7d
+      Branch {
+        Points                  [0, -180]
+        DstBlock                "MX_DSASET5"
+        DstPort                 1
+        #GUID                   c99cbc2b-0c78-4afe-8aa4-a3fa9d3a32c9
+      }
+      Branch {
+        Points                  [0, 320; 50, 0]
+        #GUID                   18e615d1-f129-464b-b567-4034a8efc22a
+        Branch {
+          Points                  [0, -75]
+          DstBlock                "TRNDV_ACS_MCS"
+          DstPort                 1
+          #GUID                   c9482428-b715-49b1-b2e4-b429d733ffb9
+        }
+        Branch {
+          DstBlock                "VTOR32"
+          DstPort                 1
+          #GUID                   e23e3001-fa3d-4489-9148-338a45d172c1
+        }
+      }
+    }
+    Line {
+      SrcBlock                "MX_MAT_data"
+      SrcPort                 1
+      DstBlock                "MX_DSASET5"
+      DstPort                 2
+      #GUID                   7e283ff9-195c-4726-95a4-bc75d70b2980
+    }
+    Line {
+      SrcBlock                "MX_VEC"
+      SrcPort                 1
+      DstBlock                "MX_DSASET_jointCoords"
+      DstPort                 2
+      #GUID                   3cab4d78-4cca-41d9-bc06-6f7db4267e46
+    }
+    Line {
+      SrcBlock                "NOT_2"
+      SrcPort                 1
+      Points                  [20, 0]
+      #GUID                   05c4c806-93e6-4e59-8722-5fc2f47e07c2
+      Branch {
+        Points                  [0, 45]
+        DstBlock                "INTE"
+        DstPort                 3
+        #GUID                   ff904e4e-e55b-4ac6-b85e-9382c47d0dde
+      }
+      Branch {
+        Points                  [165, 0; 0, 15]
+        DstBlock                "MX_DSASET5"
+        DstPort                 8
+        #GUID                   63832309-d1ad-4efc-bbaf-3084b708590f
+      }
+    }
+    Line {
+      SrcBlock                "REL"
+      SrcPort                 1
+      DstBlock                "SSW"
+      DstPort                 3
+      #GUID                   c048bc33-669d-43b2-b831-6d3586dcc2d6
+    }
+    Line {
+      SrcBlock                "REXLANG_GetPeriod"
+      SrcPort                 2
+      DstBlock                "Goto_69"
+      DstPort                 1
+      #GUID                   97c537ff-4002-4bc4-88ef-93a398fb5e11
+    }
+    Line {
+      SrcBlock                "RTOI"
+      SrcPort                 1
+      Points                  [30, 0]
+      #GUID                   c64e77eb-12bc-45f7-8b43-afd9ca842098
+      Branch {
+        Points                  [0, -55]
+        DstBlock                "MX_DSASET5"
+        DstPort                 5
+        #GUID                   253c5a1a-f057-4f3c-9b4b-ee65915b4ffb
+      }
+      Branch {
+        Points                  [0, 200]
+        DstBlock                "TRND"
+        DstPort                 1
+        #GUID                   5cda0e96-7b60-45f8-a554-901f8f9ccd8b
+      }
+    }
+    Line {
+      SrcBlock                "RTOV"
+      SrcPort                 1
+      Points                  [10, 0]
+      DstBlock                "MX_DSASET_time"
+      DstPort                 1
+      #GUID                   b6d3daa8-a9e3-4951-927f-c920392b57e2
+    }
+    Line {
+      SrcBlock                "SR_APP_runPanasonicDistanceMeterCalibration"
+      SrcPort                 1
+      DstBlock                "Display3"
+      DstPort                 1
+      #GUID                   ba5d3a24-80d2-4a7d-98a3-0edcd0c6b793
+    }
+    Line {
+      SrcBlock                "SR_APP_runTrajGen"
+      SrcPort                 1
+      DstBlock                "Display"
+      DstPort                 1
+      #GUID                   dcaf74a6-ea3c-4b45-aaa2-b6c788b2f17c
+    }
+    Line {
+      SrcBlock                "SSW"
+      SrcPort                 1
+      Points                  [25, 0]
+      DstBlock                "RTOV"
+      DstPort                 3
+      #GUID                   102b17ae-63ee-4a39-89d2-c6e37d158541
+    }
+    Line {
+      SrcBlock                "TIMER_"
+      SrcPort                 1
+      DstBlock                "saveRecordedData"
+      DstPort                 1
+      #GUID                   788f0d0d-81de-486c-9c77-0b44a4480ed4
+    }
+    Line {
+      SrcBlock                "TeachPointsFilenameContinual"
+      SrcPort                 1
+      DstBlock                "Display2"
+      DstPort                 1
+      #GUID                   9d791d92-55ba-4309-b19d-7674b04ead4d
+    }
+    Line {
+      SrcBlock                "baseComp"
+      SrcPort                 1
+      DstBlock                "VTOR_APP_baseComp"
+      DstPort                 1
+      #GUID                   d5289873-87ee-4978-8779-a385e958bacc
+    }
+    Line {
+      SrcBlock                "endEffComp"
+      SrcPort                 1
+      DstBlock                "VTOR_APP_endEffComp"
+      DstPort                 1
+      #GUID                   c957f238-1cd9-49d2-af44-34a3278d438a
+    }
+    Line {
+      SrcBlock                "endEffComp_index"
+      SrcPort                 1
+      DstBlock                "REL"
+      DstPort                 1
+      #GUID                   05046b04-647f-4b9f-b242-050fd3e92b2e
+    }
+    Annotation {
+      Position                [910, 540]
+      Text                    "0: trackedDataFilter1 - Windows FIR filter\n1: trackedDataFilter2 - bSpline filter + Feedrate control"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   103c17f9-2977-4f3f-8430-339669aa8a1f
+    }
+    Annotation {
+      Position                [1525, 475]
+      Text                    "bSplineFilter_feedrate velocity profile"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   cf07e9e7-a3c3-41ad-8dde-29842cea79f0
+    }
+    Annotation {
+      Position                [1765, 505]
+      Text                    "[mm/s]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "white"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                10
+      #GUID                   4eab8e7d-1a6e-4d08-9e0b-3cde99fac796
+    }
+    Annotation {
+      Position                [1765, 540]
+      Text                    "[mm/s2]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   3106fd5f-dbac-47a0-a7fc-3396a3df03df
+    }
+    Annotation {
+      Position                [1765, 580]
+      Text                    "[deg/s]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   a8ef648c-6f71-4d4b-8d35-bad4c86e7969
+    }
+    Annotation {
+      Position                [1765, 615]
+      Text                    "[deg/s2]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   1483e7dc-bba0-4675-9e64-82fb7fd3d362
+    }
+    Annotation {
+      Position                [905, 615]
+      Text                    "další parametry filtrů v cfg souboru: config_trajGenerator"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   d8ac452f-b3e6-4313-b170-a6ddbb0fc0dc
+    }
+    Annotation {
+      Position                [1200, 460]
+      Text                    "bSplineFilter_feedrateMODE = 0 ... feedrate dle translace\nbSplineFilter_feedrateMODE = 1 ... feedrate dle rotace"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   d923c964-3ae1-4abf-b196-23879089d0e7
+    }
+    Annotation {
+      Position                [960, 15]
+      Text                    "Datový postprocesor interface"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                20
+      #GUID                   b345fa2d-ccf9-421c-892f-9461dcc80796
+    }
+    Annotation {
+      Position                [965, 50]
+      Text                    "VSTUPY do Datového postprocesoru"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "orange"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                14
+      #GUID                   9083a14e-1923-4978-95d3-354441972b6d
+    }
+    Annotation {
+      Position                [965, 75]
+      Text                    "VÝSTUPY do Datového postprocesoru"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "yellow"
+      FontSize                14
+      #GUID                   1a89bc0d-0548-42bd-a71b-6fb1e69a219b
+    }
+    Annotation {
+      Position                [1225, 745]
+      Text                    "MAX. 5 minut záznamu"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "white"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                10
+      #GUID                   7c08c5b1-697f-437d-87e6-bd9d7b4975ae
+    }
+    Annotation {
+      Position                [1820, 20]
+      Text                    "Kalibrace laserového dálkoměru"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                20
+      #GUID                   4c07be13-b1a9-40ed-9560-77c968fdefd8
+    }
+    Annotation {
+      Position                [90, 545]
+      Text                    "-1: NENÍ vybrána laserová dotyková sonda - interpolace naučených bodů koncového efektoru (včetně kompenzací)\n0: JE vybrána dotyková sonda - ale data nejsou validní\n1: JE vybrána dotyková sonda - a data jsou validní"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   79cbe2b6-a235-4941-9c89-632f675c6267
+    }
+  }
+}

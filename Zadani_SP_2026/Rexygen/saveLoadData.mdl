@@ -1,0 +1,1366 @@
+Model {
+  Name                    "saveLoadData"
+  Version                 3.00
+  #RexVersion             "3.00.1 rev. 16079, Date 2024-03-04"
+  ShowPortLabels          on
+  #RexVersion             "2.52.0 rev. 14374 - REXCONV, Date 2022-8-18"
+  ShowPortLabels          on
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  ShowPortLabels          on
+  #RexVersion             "3.0.1 rev. 16079 - REXCONV, Date 2024-3-4"
+  ShowPortLabels          on
+  SavedCharacterEncoding  "UTF-8"
+  MaskType                "REX sequence"
+  MaskIconFrame           on
+  MaskIconOpaque          on
+  MaskIconRotate          "none"
+  MaskIconUnits           "autoscale"
+  BlockDefaults {
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    NamePlacement           "normal"
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+    ShowName                on
+    Orientation             "right"
+  }
+  AnnotationDefaults {
+    HorizontalAlignment     "left"
+    VerticalAlignment       "middle"
+    ForegroundColor         "black"
+    BackgroundColor         "white"
+    DropShadow              off
+    FontName                "Arial"
+    FontSize                10
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  LineDefaults {
+    FontName                "Arial"
+    FontSize                9
+    FontWeight              "normal"
+    FontAngle               "normal"
+  }
+  System {
+    Name                    "saveLoadData"
+    Location                [-155, 309, 1765, 1073]
+    #GUID                   "92ce8c2f-ea0f-43f0-8ece-8d5ae620ac0e"
+    Block {
+      BlockType               Inport
+      Name                    "LOAD"
+      Position                [1065, 358, 1095, 372]
+      Port                    1
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "37b5c4ce-1b10-4221-a564-51ca448f0701"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "saveRecordedData"
+      Position                [55, 1293, 85, 1307]
+      Port                    2
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "5cccba36-5acd-4bf7-a110-b273258099f6"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "GROUP_pos"
+      Position                [370, 503, 400, 517]
+      Port                    3
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "ce76ffb4-1e6f-4742-91fe-9bd872483ad4"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "teachPoint"
+      Position                [370, 533, 400, 547]
+      Port                    4
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "24e189b7-3e7d-470e-9bbf-423c1aa84935"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "manRowIndex"
+      Position                [370, 653, 400, 667]
+      Port                    5
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "e84609d6-91b9-4dea-8566-095bb3f4da7f"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "manRowEnable"
+      Position                [370, 683, 400, 697]
+      Port                    6
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "b1fba34e-79a3-4a72-b4f7-7d0c63ac7bd8"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "storePoints2Disk"
+      Position                [370, 623, 400, 637]
+      Port                    7
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "ca9ab8e0-4ada-4dc2-aac2-41e42062847a"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "erasePoint"
+      Position                [370, 563, 400, 577]
+      Port                    8
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "18cc8f7c-2735-4543-8756-ab9a1c718ef5"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "recordedData"
+      Position                [55, 1198, 85, 1212]
+      Port                    9
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "67236938-f124-4f85-b80e-886ae20743ad"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "clearAllPoints"
+      Position                [370, 713, 400, 727]
+      Port                    10
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "80fc3e70-a6fd-4251-ba68-5f180332e6da"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "reloadPointsFromDisk"
+      Position                [370, 743, 400, 757]
+      Port                    11
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "4339f709-599d-423d-a2e5-2a9a010d9e0c"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "presetCounterValue"
+      Position                [370, 773, 400, 787]
+      Port                    12
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "16892519-029f-4094-ac87-01868dcd633d"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "RUN_presetCounter"
+      Position                [370, 803, 400, 817]
+      Port                    13
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "2747684e-e42c-48f8-86db-ce40ee1b5bf1"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "AXES_pos"
+      Position                [370, 473, 400, 487]
+      Port                    14
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "a9c41bec-7609-4f2b-8260-c73900b233ac"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "RMfeedFileName"
+      Position                [985, 343, 1015, 357]
+      Port                    15
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "12632e0b-9048-477d-82ff-d42b596307d5"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "TeachPointsFilename"
+      Position                [370, 593, 400, 607]
+      Port                    16
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "9a399c44-30a5-49e0-842a-8df17eca61cb"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "TeachPointsFilenameContinual"
+      Position                [310, 1213, 340, 1227]
+      Port                    17
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "aea3277e-bea4-4c3b-8d0a-8cc8259edd00"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "CounterUP"
+      Position                [370, 833, 400, 847]
+      Port                    18
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "9ca5b0fc-e794-4a0e-9303-7c1e256c8022"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "CounterDOWN"
+      Position                [370, 863, 400, 877]
+      Port                    19
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "71a01335-96ce-4bac-941d-60f6f7716827"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "endEffComp_index"
+      Position                [1040, 678, 1070, 692]
+      Port                    20
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "36291487-e9f5-4afe-a4ea-a62c5a2a7613"
+    }
+    Block {
+      BlockType               Inport
+      Name                    "distancePanasonic"
+      Position                [290, 908, 320, 922]
+      Port                    21
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "02f3bb2b-1be9-4e72-80be-a98051646248"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "AND_"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [790, 1248, 825, 1272]
+      SourceBlock             "logiclib/AND"
+      #GUID                   "f95fafd2-fdc3-4e94-8cf0-54e5996d8a72"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "AND_RMfeedLoaded"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [1400, 408, 1435, 432]
+      SourceBlock             "logiclib/AND"
+      FontSize                10
+      #GUID                   "ca989a3b-da2f-48ba-acdd-c54b1d2de13e"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "BINS"
+      Ports                   [1, 2, 0, 0, 0]
+      Position                [1140, 723, 1190, 747]
+      SourceBlock             "genlib/BINS"
+      Y0                      off
+      t1                      1
+      t2                      2
+      t3                      0
+      t4                      0
+      t5                      0
+      t6                      0
+      t7                      0
+      t8                      0
+      RPT                     off
+      FontSize                10
+      #GUID                   "5741cb73-9b7b-4cf7-addb-53dda6b3586e"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNB"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1090, 728, 1110, 742]
+      SourceBlock             "mathlib/CNB"
+      YCN                     on
+      #GUID                   "c55026f6-1359-4d8f-96e7-df960e8c519a"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNI"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1115, 688, 1135, 702]
+      SourceBlock             "mathlib/CNI"
+      icn                     1
+      vtype                   "4: Long (I32)"
+      #GUID                   "de527e0c-236e-4a2d-9885-99e457f3a3b3"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1050, 1218, 1070, 1232]
+      SourceBlock             "mathlib/CNR"
+      ycn                     0
+      FontSize                10
+      #GUID                   "2ae99177-324b-4851-802e-719da41e4986"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_EVENT"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [100, 438, 120, 452]
+      SourceBlock             "mathlib/CNR"
+      ycn                     0
+      FontSize                10
+      #GUID                   "eb221763-880d-4fae-bc37-a24a06423912"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_FCE"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [100, 413, 120, 427]
+      SourceBlock             "mathlib/CNR"
+      ycn                     2
+      FontSize                10
+      #GUID                   "5fce5c8d-a532-4887-bc23-fa22f9ba9262"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNR_velFactor"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [90, 468, 130, 482]
+      SourceBlock             "mathlib/CNR"
+      ycn                     100
+      FontSize                10
+      #GUID                   "9261b7a1-c137-4687-a89d-c8d74a7ca769"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "CNS"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1005, 640, 1275, 660]
+      SourceBlock             "stringlib/CNS"
+      scv                     "endEffComp_panasonicDistanceMeter.csv"
+      nmax                    0
+      FontSize                10
+      #GUID                   "ddc6e740-4240-473f-8b7d-7c0f6cddcb66"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "DELM"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1480, 408, 1505, 422]
+      SourceBlock             "analoglib/DELM"
+      del                     1
+      nmax                    100
+      FontSize                10
+      #GUID                   "578030f7-f353-4289-9ce6-67be156512e5"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "DELM2"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [445, 1243, 470, 1257]
+      SourceBlock             "analoglib/DELM"
+      del                     1
+      nmax                    100
+      FontSize                10
+      #GUID                   "be4073e3-42fb-49bf-ac98-e424a6fac037"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [135, 1293, 160, 1307]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      FontSize                10
+      #GUID                   "524f33f2-8442-4e41-b53a-ead21cb08a56"
+      #SignalWatchMask        "03"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_1"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [980, 1263, 1005, 1277]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      FontSize                10
+      #GUID                   "0f12db49-528e-435f-a510-5bf30658bf10"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "EDGE_2"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1275, 683, 1300, 697]
+      SourceBlock             "logiclib/EDGE"
+      iedge                   "1: Rising edge"
+      #GUID                   "c182dae6-99f5-4b4d-9670-470c19d09ee8"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "LPBRK"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1295, 485, 1305, 495]
+      Orientation             left
+      SourceBlock             "execlib/LPBRK"
+      ShowName                off
+      RB                      off
+      #GUID                   "334db3d1-4938-4f57-bc27-5ba5c620cb09"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MB_DSCAL"
+      Ports                   [5, 2, 0, 0, 0]
+      Position                [1105, 1202, 1150, 1278]
+      SourceBlock             "matrixlib/MB_DSCAL"
+      #GUID                   "cb3fe936-72da-42a1-839d-2534a0896787"
+      #SignalWatchMask        "7f"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_DIM2"
+      Ports                   [1, 7, 0, 0, 0]
+      Position                [465, 1122, 510, 1178]
+      SourceBlock             "matrixlib/MX_DIM"
+      #GUID                   "38779989-fdcb-49a2-a8c1-5e18bf9352f6"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_MAT"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1045, 323, 1075, 337]
+      SourceBlock             "matrixlib/MX_MAT"
+      m                       100000
+      n                       30
+      ld                      0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   "0c754e7a-a5d7-4bab-b753-323d8ce0d6fa"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_MAT_endEffComp_laserTouchProbe"
+      Ports                   [0, 1, 0, 0, 0]
+      Position                [1090, 608, 1120, 622]
+      SourceBlock             "matrixlib/MX_MAT"
+      m                       1
+      n                       6
+      ld                      0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   "a22fc313-bc74-49e5-8ae4-61a7b01bd00b"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_SLFS"
+      Ports                   [4, 3, 0, 0, 0]
+      Position                [1190, 327, 1245, 388]
+      SourceBlock             "matrixlib/MX_SLFS"
+      mode                    "2: edge-triggered file"
+      format                  "2: CSV(semicolon)"
+      prec                    6
+      TRN                     on
+      nmax                    1000000
+      FontSize                10
+      #GUID                   "40358293-a65f-4a78-b5d5-9c28ae685029"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_SLFS1"
+      Ports                   [4, 3, 0, 0, 0]
+      Position                [1325, 607, 1380, 668]
+      SourceBlock             "matrixlib/MX_SLFS"
+      mode                    "2: edge-triggered file"
+      format                  "2: CSV(semicolon)"
+      prec                    6
+      TRN                     off
+      nmax                    1000000
+      FontSize                10
+      #GUID                   "a852e37f-2904-4cc2-a927-7285a2582d0f"
+      #SignalWatchMask        "7f00"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "MX_SLFS_TrackerRecordedData"
+      Ports                   [4, 3, 0, 0, 0]
+      Position                [605, 1197, 660, 1258]
+      SourceBlock             "matrixlib/MX_SLFS"
+      mode                    "2: edge-triggered file"
+      format                  "1: CSV"
+      prec                    6
+      TRN                     on
+      nmax                    0
+      FontSize                10
+      #GUID                   "d3bb69ee-d8b2-4ec8-a69c-4b694a73d8fd"
+      #SignalWatchMask        "7f00"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "NOT_"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1045, 1263, 1070, 1277]
+      SourceBlock             "logiclib/NOT"
+      #GUID                   "681722bf-7ee3-4882-b620-3a062aef30da"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "OR_"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [1215, 683, 1250, 707]
+      SourceBlock             "logiclib/OR"
+      #GUID                   "265aeb61-1f70-4d58-8f4b-bc2a5349aea7"
+      #SignalWatchMask        "0f"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "REL"
+      Ports                   [2, 1, 0, 0, 0]
+      Position                [1285, 373, 1310, 397]
+      SourceBlock             "mathlib/REL"
+      irel                    "1: equality (==)"
+      FontSize                10
+      #GUID                   "bd1bc315-8b4a-4a73-971d-6d42b72855a7"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "REL1"
+      Ports                   [2, 1, 0, 0, 0]
+      Position                [725, 1243, 750, 1267]
+      SourceBlock             "mathlib/REL"
+      irel                    "1: equality (==)"
+      FontSize                10
+      #GUID                   "cd2bfabc-73af-44e6-aa44-d5eae4e27606"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "REL2"
+      Ports                   [2, 1, 0, 0, 0]
+      Position                [1155, 678, 1180, 702]
+      SourceBlock             "mathlib/REL"
+      irel                    "1: equality (==)"
+      FontSize                10
+      #GUID                   "52176bc1-ab95-4ce7-ab2c-d965405eba20"
+      #SignalWatchMask        "07"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOI"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [1540, 408, 1565, 422]
+      SourceBlock             "mathlib/RTOI"
+      vtype                   "4: Long (I32)"
+      SAT                     on
+      #GUID                   "5eca9dfa-b745-4122-bc4b-c000b62bcebf"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOI2"
+      Ports                   [1, 1, 0, 0, 0]
+      Position                [495, 1243, 520, 1257]
+      SourceBlock             "mathlib/RTOI"
+      vtype                   "4: Long (I32)"
+      SAT                     on
+      #GUID                   "93c570b6-855b-41dd-b8d1-b42e5f19eff4"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOV"
+      Ports                   [9, 1, 0, 0, 0]
+      Position                [370, 897, 415, 993]
+      SourceBlock             "matrixlib/RTOV"
+      nmax                    2
+      offset                  0
+      n                       2
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   "e3d2448c-ee9a-47fb-9dbe-a7e34760f6a4"
+      #SignalWatchMask        "ff03"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "RTOV4"
+      Ports                   [9, 1, 0, 0, 0]
+      Position                [230, 402, 275, 498]
+      SourceBlock             "matrixlib/RTOV"
+      nmax                    3
+      offset                  0
+      n                       3
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   "945ad1e1-d2c4-4162-b57d-7b832a79918c"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "SR"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [1275, 438, 1310, 462]
+      SourceBlock             "logiclib/SR"
+      #GUID                   "bba87026-d66d-4257-97b0-001c4b6060d8"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "SR2"
+      Ports                   [2, 2, 0, 0, 0]
+      Position                [880, 1248, 915, 1272]
+      SourceBlock             "logiclib/SR"
+      #GUID                   "d3340fe7-72b4-49d3-b04c-910d5e0eebd6"
+      #SignalWatchMask        "0f"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "TeachPoints"
+      Ports                   [16, 6, 0, 0, 0]
+      Position                [470, 443, 635, 907]
+      SourceBlock             "lib_mc2_axis/TeachPoints"
+      ShowPortLabels          on
+      FontSize                10
+      BackgroundColor         "lightBlue"
+      ACSdim                  6
+      MCSdim                  6
+      stateDim                3
+      #GUID                   "655e0d5d-8c1c-4f14-9fbc-7f9edec0ce68"
+    }
+    Block {
+      BlockType               Reference
+      Name                    "VTOR1"
+      Ports                   [1, 8, 0, 0, 0]
+      Position                [1485, 647, 1530, 733]
+      SourceBlock             "matrixlib/VTOR"
+      n                       6
+      offset                  0
+      etype                   "8: Double (F64)"
+      FontSize                10
+      #GUID                   "315e76bb-933b-4ab2-a0e7-301e2ca1e146"
+      #SignalWatchMask        "ff01"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "LOADED_RMfeed"
+      Position                [1700, 408, 1730, 422]
+      Port                    1
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "88919d63-c10a-4320-8989-a4209b0a2dab"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "loadedData_RMfeed"
+      Position                [1700, 338, 1730, 352]
+      Port                    2
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "2982e072-0d00-43d2-9564-5164305e646f"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "targetPointACS"
+      Position                [675, 483, 705, 497]
+      Port                    3
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "2403e776-215f-4b38-b557-1dd7f6b74ae3"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "targetPointMCS"
+      Position                [675, 783, 705, 797]
+      Port                    4
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "64942d96-74f7-4a16-8f32-3c3a43708370"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "points"
+      Position                [675, 558, 705, 572]
+      Port                    5
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "546ad449-ddac-4113-aaac-749c38f35977"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "teachPointsLoaded"
+      Position                [675, 708, 705, 722]
+      Port                    6
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "c1f1cd1d-cd1c-458e-9898-32aff366940c"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "teachPointsSaved"
+      Position                [675, 633, 705, 647]
+      Port                    7
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "f7375193-9028-481a-964f-8ae96de7f1b8"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "pointToWrite"
+      Position                [675, 858, 705, 872]
+      Port                    8
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "9039d0f2-d457-4163-83b0-4ce65a20defb"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "TeachPointsContinualSaved"
+      Position                [1015, 1158, 1045, 1172]
+      Port                    9
+      OutDataTypeStr          "Inherit: auto"
+      BackgroundColor         "green"
+      FontSize                10
+      #GUID                   "d422091e-c99b-4e23-a5b1-918fcc102828"
+    }
+    Block {
+      BlockType               Outport
+      Name                    "endEffComp_laserTouchProbe"
+      Position                [1495, 613, 1525, 627]
+      Port                    10
+      FontSize                10
+      BackgroundColor         "green"
+      #GUID                   "49b9c8e4-9c59-4e65-8018-57b8e33168b4"
+    }
+    Line {
+      SrcBlock                "AND_"
+      SrcPort                 1
+      DstBlock                "SR2"
+      DstPort                 1
+      #GUID                   "a83b31b4-8ab5-4ed6-be32-1706432495f3"
+    }
+    Line {
+      SrcBlock                "AND_RMfeedLoaded"
+      SrcPort                 1
+      DstBlock                "DELM"
+      DstPort                 1
+      #GUID                   "3cc612f3-39b3-476a-98e9-b8b99999b0f7"
+    }
+    Line {
+      SrcBlock                "AXES_pos"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 2
+      #GUID                   "32471b42-bae7-4a14-ae6e-696eb20d2e14"
+    }
+    Line {
+      SrcBlock                "BINS"
+      SrcPort                 1
+      Points                  [5, 0]
+      DstBlock                "OR_"
+      DstPort                 2
+      #GUID                   "6007353e-3c5f-49cc-a822-4a53b8c4a9e6"
+    }
+    Line {
+      SrcBlock                "CNB"
+      SrcPort                 1
+      DstBlock                "BINS"
+      DstPort                 1
+      #GUID                   "78ddb3e0-d0f0-42b7-8e2e-38e8228d4618"
+    }
+    Line {
+      SrcBlock                "CNI"
+      SrcPort                 1
+      DstBlock                "REL2"
+      DstPort                 2
+      #GUID                   "ce1104c0-4a79-4240-a5aa-0681369a9930"
+    }
+    Line {
+      SrcBlock                "CNR"
+      SrcPort                 1
+      DstBlock                "MB_DSCAL"
+      DstPort                 2
+      #GUID                   "aa7b9792-5112-4cc6-9bfb-caab5eb4c28e"
+    }
+    Line {
+      SrcBlock                "CNR_EVENT"
+      SrcPort                 1
+      Points                  [80, 0; 0, -15]
+      DstBlock                "RTOV4"
+      DstPort                 3
+      #GUID                   "bea92571-d93c-403b-8682-b2678cb3a0c5"
+    }
+    Line {
+      SrcBlock                "CNR_FCE"
+      SrcPort                 1
+      DstBlock                "RTOV4"
+      DstPort                 2
+      #GUID                   "eb4c9d55-54be-47b9-ad89-3c18d75ae8a5"
+    }
+    Line {
+      SrcBlock                "CNR_velFactor"
+      SrcPort                 1
+      Points                  [80, 0]
+      DstBlock                "RTOV4"
+      DstPort                 4
+      #GUID                   "c517674e-6c4b-404b-a809-76e01f894a96"
+    }
+    Line {
+      SrcBlock                "CNS"
+      SrcPort                 1
+      Points                  [0, -20]
+      DstBlock                "MX_SLFS1"
+      DstPort                 2
+      #GUID                   "9cd76552-d208-472b-a653-295ea819fa4d"
+    }
+    Line {
+      SrcBlock                "CounterDOWN"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 15
+      #GUID                   "136bc445-c2f0-4b3d-b2cf-2321ad049549"
+    }
+    Line {
+      SrcBlock                "CounterUP"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 14
+      #GUID                   "883f1ed7-be96-475c-b98f-51990877e273"
+    }
+    Line {
+      SrcBlock                "DELM"
+      SrcPort                 1
+      DstBlock                "RTOI"
+      DstPort                 1
+      #GUID                   "6c8e8b8f-b74f-46d3-9244-77764f641977"
+    }
+    Line {
+      SrcBlock                "DELM2"
+      SrcPort                 1
+      DstBlock                "RTOI2"
+      DstPort                 1
+      #GUID                   "3397fd82-6e98-4c5c-998c-812987fd7d35"
+    }
+    Line {
+      SrcBlock                "EDGE_"
+      SrcPort                 1
+      Points                  [250, 0]
+      #GUID                   "cdcd5c52-d414-4c34-9c93-f3af40df1204"
+      Branch {
+        Points                  [0, -50]
+        DstBlock                "DELM2"
+        DstPort                 1
+        #GUID                   "25334760-aef3-4e3c-a579-fd82cffdebd2"
+      }
+      Branch {
+        Points                  [450, 0]
+        DstBlock                "SR2"
+        DstPort                 2
+        #GUID                   "c4feef1f-aa61-4ed9-80d2-6f01424344f6"
+      }
+    }
+    Line {
+      SrcBlock                "EDGE_1"
+      SrcPort                 1
+      DstBlock                "NOT_"
+      DstPort                 1
+      #GUID                   "cd3c2e2a-92e3-4372-9cff-572a92793342"
+    }
+    Line {
+      SrcBlock                "EDGE_2"
+      SrcPort                 1
+      Points                  [5, 0]
+      DstBlock                "MX_SLFS1"
+      DstPort                 3
+      #GUID                   "08799df1-771c-414b-94bd-59f65eba22cf"
+    }
+    Line {
+      SrcBlock                "GROUP_pos"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 3
+      #GUID                   "6c6e403c-0bc6-4c5c-8d97-6d535a08ef40"
+    }
+    Line {
+      SrcBlock                "LOAD"
+      SrcPort                 1
+      Points                  [35, 0]
+      #GUID                   "db511091-1ada-4224-b290-c7e73e34d304"
+      Branch {
+        DstBlock                "MX_SLFS"
+        DstPort                 3
+        #GUID                   "8d692894-464a-4e66-89a3-ad067249e301"
+      }
+      Branch {
+        Points                  [0, 80]
+        DstBlock                "SR"
+        DstPort                 1
+        #GUID                   "e4f54c4b-7906-488e-b843-37062f090901"
+      }
+    }
+    Line {
+      SrcBlock                "LPBRK"
+      SrcPort                 1
+      Points                  [-40, 0; 0, -35]
+      DstBlock                "SR"
+      DstPort                 2
+      #GUID                   "b615fe41-e049-4f25-b1df-a26a2bbb4e77"
+    }
+    Line {
+      SrcBlock                "MX_MAT"
+      SrcPort                 1
+      Points                  [0, 5]
+      DstBlock                "MX_SLFS"
+      DstPort                 1
+      #GUID                   "c1691d49-6618-4c66-9545-12102c093b13"
+    }
+    Line {
+      SrcBlock                "MX_MAT_endEffComp_laserTouchProbe"
+      SrcPort                 1
+      DstBlock                "MX_SLFS1"
+      DstPort                 1
+      #GUID                   "8fb01dfd-93e1-4793-8c90-eeee1c8faff1"
+    }
+    Line {
+      SrcBlock                "MX_SLFS"
+      SrcPort                 1
+      Points                  [0, 5]
+      DstBlock                "loadedData_RMfeed"
+      DstPort                 1
+      #GUID                   "25a90be0-a34d-49ee-b143-6bff8db8514e"
+    }
+    Line {
+      SrcBlock                "MX_SLFS"
+      SrcPort                 3
+      DstBlock                "REL"
+      DstPort                 1
+      #GUID                   "269958c0-cdd3-4631-ae59-742274565517"
+    }
+    Line {
+      SrcBlock                "MX_SLFS1"
+      SrcPort                 1
+      Points                  [35, 0]
+      #GUID                   "25e68c59-1f44-43f2-ad14-89e7d046ba35"
+      Branch {
+        Points                  [0, 70]
+        DstBlock                "VTOR1"
+        DstPort                 1
+        #GUID                   "9e1bb8fb-b440-49f8-b971-603862729e81"
+      }
+      Branch {
+        DstBlock                "endEffComp_laserTouchProbe"
+        DstPort                 1
+        #GUID                   "b05619be-016e-46d8-9480-539d3e27ec83"
+      }
+    }
+    Line {
+      SrcBlock                "MX_SLFS_TrackerRecordedData"
+      SrcPort                 1
+      DstBlock                "MB_DSCAL"
+      DstPort                 1
+      #GUID                   "23ac9090-9bd3-4557-b2e5-f0f606e0c2d2"
+    }
+    Line {
+      SrcBlock                "MX_SLFS_TrackerRecordedData"
+      SrcPort                 3
+      DstBlock                "REL1"
+      DstPort                 1
+      #GUID                   "c365026e-8625-49fa-a092-e4705ac2111a"
+    }
+    Line {
+      SrcBlock                "NOT_"
+      SrcPort                 1
+      DstBlock                "MB_DSCAL"
+      DstPort                 5
+      #GUID                   "c579fa49-e839-4fc8-8ddf-f4a1900bb047"
+    }
+    Line {
+      SrcBlock                "OR_"
+      SrcPort                 1
+      DstBlock                "EDGE_2"
+      DstPort                 1
+      #GUID                   "e1d9b232-555d-475a-aa5b-029029bf5f17"
+    }
+    Line {
+      SrcBlock                "REL"
+      SrcPort                 1
+      Points                  [40, 0; 0, 30]
+      DstBlock                "AND_RMfeedLoaded"
+      DstPort                 1
+      #GUID                   "0052fa75-c463-4b17-9d4f-3cb312b2fb82"
+    }
+    Line {
+      SrcBlock                "REL1"
+      SrcPort                 1
+      DstBlock                "AND_"
+      DstPort                 1
+      #GUID                   "16697aeb-239a-4084-935c-839b04947575"
+    }
+    Line {
+      SrcBlock                "REL2"
+      SrcPort                 1
+      DstBlock                "OR_"
+      DstPort                 1
+      #GUID                   "617a548c-4f8b-4154-8661-855e87ed445f"
+    }
+    Line {
+      SrcBlock                "RMfeedFileName"
+      SrcPort                 1
+      DstBlock                "MX_SLFS"
+      DstPort                 2
+      #GUID                   "091298aa-e7e5-4d83-9f55-49762f05ecb9"
+    }
+    Line {
+      SrcBlock                "RTOI"
+      SrcPort                 1
+      Points                  [80, 0]
+      #GUID                   "2bb69102-ce0c-459c-ad82-2cef04045075"
+      Branch {
+        DstBlock                "LOADED_RMfeed"
+        DstPort                 1
+        #GUID                   "a96b71e0-e1e0-47c8-a94b-89be158a0840"
+      }
+      Branch {
+        Points                  [0, 75]
+        DstBlock                "LPBRK"
+        DstPort                 1
+        #GUID                   "ee0af244-57bf-4487-8e89-746d4c15845f"
+      }
+    }
+    Line {
+      SrcBlock                "RTOI2"
+      SrcPort                 1
+      Points                  [10, 0]
+      #GUID                   "4e876dd2-339d-4c39-9e65-17052883f7c6"
+      Branch {
+        Points                  [0, 35; 240, 0]
+        DstBlock                "AND_"
+        DstPort                 2
+        #GUID                   "70d322fe-aa25-4b99-8692-d4aee6801e2d"
+      }
+      Branch {
+        DstBlock                "MX_SLFS_TrackerRecordedData"
+        DstPort                 4
+        #GUID                   "7729df65-8968-44bb-8409-3486f53a27bb"
+      }
+    }
+    Line {
+      SrcBlock                "RTOV"
+      SrcPort                 1
+      Points                  [35, 0]
+      DstBlock                "TeachPoints"
+      DstPort                 16
+      #GUID                   "a82a4a4a-bd2b-4383-80e6-c8ab38c056d1"
+    }
+    Line {
+      SrcBlock                "RTOV4"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 1
+      #GUID                   "b066cc17-2c74-4c2c-8e08-cf225cfc3be8"
+    }
+    Line {
+      SrcBlock                "RUN_presetCounter"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 13
+      #GUID                   "4c503ee7-9aba-4c6b-9c41-aa3d120445f4"
+    }
+    Line {
+      SrcBlock                "SR"
+      SrcPort                 1
+      Points                  [40, 0; 0, -20]
+      DstBlock                "AND_RMfeedLoaded"
+      DstPort                 2
+      #GUID                   "746940e6-6b19-4b1f-bb6a-e1d484d2f31d"
+    }
+    Line {
+      SrcBlock                "SR2"
+      SrcPort                 1
+      Points                  [25, 0]
+      #GUID                   "30df1fd7-e813-456f-8f1a-bed39d23c834"
+      Branch {
+        Points                  [0, 15]
+        DstBlock                "EDGE_1"
+        DstPort                 1
+        #GUID                   "cc6328c5-2a48-4b08-b274-c2d9b70e8647"
+      }
+      Branch {
+        Points                  [0, -90]
+        DstBlock                "TeachPointsContinualSaved"
+        DstPort                 1
+        #GUID                   "3d4fc57b-9342-4d3b-9ddf-376e8555abc3"
+      }
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 1
+      DstBlock                "targetPointACS"
+      DstPort                 1
+      #GUID                   "8bfd86a6-d289-4b28-9168-26de6c06d8aa"
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 2
+      DstBlock                "points"
+      DstPort                 1
+      #GUID                   "3952a410-7c26-49c2-8df0-cb4df129ca3a"
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 3
+      DstBlock                "teachPointsSaved"
+      DstPort                 1
+      #GUID                   "d6461a0d-e79c-4708-8a42-ada9ce959012"
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 4
+      DstBlock                "teachPointsLoaded"
+      DstPort                 1
+      #GUID                   "afbd07ec-ab3a-4cf2-8ebd-80b394a8e15c"
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 5
+      DstBlock                "targetPointMCS"
+      DstPort                 1
+      #GUID                   "57daa1d5-6c2d-418e-a2dd-f9e7246ef020"
+    }
+    Line {
+      SrcBlock                "TeachPoints"
+      SrcPort                 6
+      DstBlock                "pointToWrite"
+      DstPort                 1
+      #GUID                   "85922d85-c2bd-4e7e-b0e3-0e0c6392723e"
+    }
+    Line {
+      SrcBlock                "TeachPointsFilename"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 6
+      #GUID                   "4ae9f59b-f0f8-46c2-8739-c145b3bd7e95"
+    }
+    Line {
+      SrcBlock                "TeachPointsFilenameContinual"
+      SrcPort                 1
+      DstBlock                "MX_SLFS_TrackerRecordedData"
+      DstPort                 2
+      #GUID                   "c124f510-4b5c-4253-a36c-5eda1d3e98e3"
+    }
+    Line {
+      SrcBlock                "clearAllPoints"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 10
+      #GUID                   "e7446a34-b218-428e-88f1-984c6cdd4a87"
+    }
+    Line {
+      SrcBlock                "distancePanasonic"
+      SrcPort                 1
+      DstBlock                "RTOV"
+      DstPort                 2
+      #GUID                   "e194ffa3-0b10-4136-b082-8f0a06ccba79"
+    }
+    Line {
+      SrcBlock                "endEffComp_index"
+      SrcPort                 1
+      DstBlock                "REL2"
+      DstPort                 1
+      #GUID                   "345cf194-e1d8-4f9e-af65-a359724fb445"
+    }
+    Line {
+      SrcBlock                "erasePoint"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 5
+      #GUID                   "d17a2053-0cff-4095-b656-565da77f76fb"
+    }
+    Line {
+      SrcBlock                "manRowEnable"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 9
+      #GUID                   "cd4f9f29-2a3d-4090-81cf-e43c3a792aff"
+    }
+    Line {
+      SrcBlock                "manRowIndex"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 8
+      #GUID                   "14d03ca5-86ae-461c-9a18-eba91027bd24"
+    }
+    Line {
+      SrcBlock                "presetCounterValue"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 12
+      #GUID                   "0549de95-7d29-41b9-8fbc-dd276543875d"
+    }
+    Line {
+      SrcBlock                "recordedData"
+      SrcPort                 1
+      Points                  [330, 0]
+      #GUID                   "f1ebb7c0-7acd-4b99-abec-80e12971dde0"
+      Branch {
+        Points                  [0, -55]
+        DstBlock                "MX_DIM2"
+        DstPort                 1
+        #GUID                   "700f19e7-7392-479e-abef-f4f6c077faf8"
+      }
+      Branch {
+        DstBlock                "MX_SLFS_TrackerRecordedData"
+        DstPort                 1
+        #GUID                   "2b96cf76-61cb-405a-b9d5-9a9d41eea44e"
+      }
+    }
+    Line {
+      SrcBlock                "reloadPointsFromDisk"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 11
+      #GUID                   "54977e3e-34bb-473d-b65b-201e4240a640"
+    }
+    Line {
+      SrcBlock                "saveRecordedData"
+      SrcPort                 1
+      DstBlock                "EDGE_"
+      DstPort                 1
+      #GUID                   "e30a7cd3-cce3-4cbf-9921-56ef3fd6337c"
+    }
+    Line {
+      SrcBlock                "storePoints2Disk"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 7
+      #GUID                   "d27f1c1f-ca56-4c7a-b61b-53a2ec0de062"
+    }
+    Line {
+      SrcBlock                "teachPoint"
+      SrcPort                 1
+      DstBlock                "TeachPoints"
+      DstPort                 4
+      #GUID                   "89f85b90-5c27-4535-91f2-f13b6f36570d"
+    }
+    Annotation {
+      Position                [85, 495]
+      Text                    "[%]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "white"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                10
+      #GUID                   "2594d082-4d66-482b-918e-bfea2e8ff138"
+    }
+    Annotation {
+      Position                [1605, 310]
+      Text                    "Data pro RM_Feed blok (krmič)"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "white"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                10
+      #GUID                   "e919dc0a-8782-4f68-b4c6-317c3f136c8d"
+    }
+    Annotation {
+      Position                [1060, 305]
+      Text                    "Pozor: dimenze načítaných dat je fixní!!!!"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "red"
+      FontSize                10
+      #GUID                   "0c4013c7-9090-4e23-b422-fc3ff06a398b"
+    }
+    Annotation {
+      Position                [745, 485]
+      Text                    "aktualni vybrany bod v ACS"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "white"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                10
+      #GUID                   "f5df1300-2af2-48c4-996d-e254429efcb8"
+    }
+    Annotation {
+      Position                [65, 615]
+      Text                    "StateVect [FCE,EVENT,velFactor]:\n\nFCE:\n0 ... idle\n1 ... MoveJoint\n2 ... MoveLinear\n3 ... MoveJointGroup\n4 ... MoveLinearGroup\n5 ... MoveRecord\n\nEVENT: \nPro: TeachPoints: [0...pokračovat, < 0 \n\nvelFactor:\n[%]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   "2425e5c5-9a30-4edb-bb01-712c6e336413"
+    }
+    Annotation {
+      Position                [745, 785]
+      Text                    "aktualni vybrany bod v MCS"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                10
+      #GUID                   "b36177b6-bea6-4c8a-a912-8cd5a8d78a95"
+    }
+    Annotation {
+      Position                [65, 1095]
+      Text                    "SAVE DATA (CONTINUAL - task_record):"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "yellow"
+      FontSize                16
+      #GUID                   "78c30047-cd5d-44cd-bca6-2c214c9bf837"
+    }
+    Annotation {
+      Position                [90, 235]
+      Text                    "Formát datových souborů:\n- naučené body: nazev.csv: \n\třádek: fce, event, velocityFactor, ACS[deg], MCS(XYZ,ZYXEulerAngles) [mm,deg]"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                12
+      #GUID                   "3cad6f69-b229-4eae-a4fd-92ad4d4c4c93"
+    }
+    Annotation {
+      Position                [1045, 225]
+      Text                    "Formát datových souborů:\n- vygenerované body pro RMFeed: nazev_RMfeed.csv: \n\třádek: aux, ACS(POS), ACS(VEL), ACS(ACCEL) [mm,deg]\n"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      FontSize                12
+      #GUID                   "88bb1a35-2b39-48cb-a003-80feea862b80"
+    }
+    Annotation {
+      Position                [25, 30]
+      Text                    "Zde jsou umístěny všechny bloky, které mohou být časově kritické - např. SLFS"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "red"
+      ForegroundColor         "black"
+      FontName                "Arial"
+      FontWeight              "normal"
+      FontAngle               "normal"
+      FontSize                16
+      #GUID                   "c31c3cf0-e17e-4850-b00e-a6cb171657c1"
+    }
+    Annotation {
+      Position                [1040, 160]
+      Text                    "LOAD DATA:\n\nVstupní data do RM_Feed: \\REX\\data\\RMfeedFileName"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "yellow"
+      FontSize                16
+      #GUID                   "99c8001f-55c6-49b4-85a8-3ac971dc67fe"
+    }
+    Annotation {
+      Position                [90, 155]
+      Text                    "SAVE/LOAD DATA \nTeach Points (status | ACS | MCS ):\n\nVýstupní nahraná data: \\REX\\data\\teachPointsFilename"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "yellow"
+      FontSize                16
+      #GUID                   "21823f7a-f9dc-4c82-b978-e624f3d48bfc"
+    }
+    Annotation {
+      Position                [1035, 530]
+      Text                    "LOAD calibration of laser distance meter\nK nahrání dojde při změně na režim endEffComp = LaserTouchProbe\nZ fixního souboru endEffComp_panasonicDistanceMeter.csv"
+      HorizontalAlignment     "left"
+      VerticalAlignment       "top"
+      BackgroundColor         "yellow"
+      FontSize                16
+      #GUID                   "eaf6a7a3-832a-4066-acf1-63fcc9ca1d58"
+    }
+  }
+}
